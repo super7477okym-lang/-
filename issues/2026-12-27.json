@@ -5,8 +5,16 @@
     "category": "AI·테크",
     "title": "'AI의 대부' 제프리 힌턴 \"통제 못 하면 암울한 미래\" 경고",
     "audio_point": "ABC News 'This Week' 방송에서 제프리 힌턴과 버니 샌더스 상원의원이 AI 규제와 초지능 위험을 두고 직접 발언",
-    "kr_keywords": ["AI 규제", "제프리 힌턴", "초지능 위험", "인공지능 대량실업"],
-    "thumb_copy": ["AI 대부의 섬뜩한 경고", "통제 못하면 끝장난다"],
+    "kr_keywords": [
+      "AI 규제",
+      "제프리 힌턴",
+      "초지능 위험",
+      "인공지능 대량실업"
+    ],
+    "thumb_copy": [
+      "AI 대부의 섬뜩한 경고",
+      "통제 못하면 끝장난다"
+    ],
     "source_url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
     "detected_at": "2026-12-27T19:28:00+09:00"
   },
@@ -16,8 +24,16 @@
     "category": "경제·국제",
     "title": "미 AI 칩 대중 수출규제 법안 트럼프 서명 예고에 중국 반발",
     "audio_point": "중국 외교부 궈자쿤 대변인이 '단호한 대응 조치'를 경고했고, 트럼프 대통령은 NBC 전화 인터뷰에서 서명 의사를 밝힘",
-    "kr_keywords": ["AI 반도체 규제", "트럼프 중국", "엔비디아 수출통제", "미중 갈등"],
-    "thumb_copy": ["중국 \"단호히 보복\"", "AI 칩 전쟁 다시 불붙나"],
+    "kr_keywords": [
+      "AI 반도체 규제",
+      "트럼프 중국",
+      "엔비디아 수출통제",
+      "미중 갈등"
+    ],
+    "thumb_copy": [
+      "중국 \"단호히 보복\"",
+      "AI 칩 전쟁 다시 불붙나"
+    ],
     "source_url": "https://www.newstribune.com/news/2026/dec/27/china-threatens-retaliation-as-trump-says-he-will/",
     "detected_at": "2026-12-27T19:28:00+09:00"
   },
@@ -27,8 +43,16 @@
     "category": "경제·금융",
     "title": "베센트 미 재무장관 \"국채금리 상승 과도한 우려 불필요·AI 버블 아니다\"",
     "audio_point": "Axios 인터뷰에서 베센트 장관이 미 국채 매도세 우려와 AI 과잉투자 논란을 직접 일축",
-    "kr_keywords": ["미국 국채금리", "베센트 발언", "AI 버블 논란", "2027 미국 증시"],
-    "thumb_copy": ["미 재무장관 직격 발언", "AI 버블은 없다"],
+    "kr_keywords": [
+      "미국 국채금리",
+      "베센트 발언",
+      "AI 버블 논란",
+      "2027 미국 증시"
+    ],
+    "thumb_copy": [
+      "미 재무장관 직격 발언",
+      "AI 버블은 없다"
+    ],
     "source_url": "https://gmt8press.com/flash/detail/1541053",
     "detected_at": "2026-12-27T19:28:00+09:00"
   },
@@ -38,8 +62,16 @@
     "category": "경제·시사이슈",
     "title": "모디 인도 총리 \"2026년 경제 성장률 약 8%·농업 성장 사상 최고\"",
     "audio_point": "정기 라디오 연설 'Mann Ki Baat'에서 인도 경제 성과와 총수출 8,600억 달러 수치를 직접 강조",
-    "kr_keywords": ["인도 경제성장", "모디 연설", "신흥국 투자", "글로벌 공급망"],
-    "thumb_copy": ["인도 8% 폭풍 성장", "모디가 밝힌 비결"],
+    "kr_keywords": [
+      "인도 경제성장",
+      "모디 연설",
+      "신흥국 투자",
+      "글로벌 공급망"
+    ],
+    "thumb_copy": [
+      "인도 8% 폭풍 성장",
+      "모디가 밝힌 비결"
+    ],
     "source_url": "https://www.hindustantimes.com/india-news/farm-sector-clocks-4-5-growth-highest-in-any-decade-since-independence-says-pm-modi-in-mann-ki-baat-101798354001750.html",
     "detected_at": "2026-12-27T19:28:00+09:00"
   },
@@ -49,8 +81,16 @@
     "category": "국제·시사이슈",
     "title": "미 FOX 방송, 이란의 미 AI·석유 인프라 위협 논란 분석 클립 공개",
     "audio_point": "네이선 세일즈가 방송 클립에서 제재 속 이란 경제 상황과 호르무즈 해협 우회 파이프라인 대응을 언급",
-    "kr_keywords": ["중동 정세", "호르무즈 해협", "국제유가", "이란 미국"],
-    "thumb_copy": ["이란 AI·원유 위협", "미 전문가 정면 반박"],
+    "kr_keywords": [
+      "중동 정세",
+      "호르무즈 해협",
+      "국제유가",
+      "이란 미국"
+    ],
+    "thumb_copy": [
+      "이란 AI·원유 위협",
+      "미 전문가 정면 반박"
+    ],
     "source_url": "https://www.fox.com/watch/clip/fmc-z193zmqhmxe2u8dm/nathan-sales-reacts-to-iran-s-threats-against-us-ai-and-oil-infrastructure",
     "detected_at": "2026-12-27T19:28:00+09:00"
   },
@@ -60,8 +100,16 @@
     "category": "국뽕·경제",
     "title": "SK하이닉스, 업계 최초 8단 'HBM4E' 양산 시작 발표",
     "audio_point": "SK하이닉스가 차세대 32GB HBM4E(전력효율 20% 이상 개선) 양산 개시를 공식 발표하며 글로벌 고객 인증 가속 예고",
-    "kr_keywords": ["SK하이닉스", "HBM4E 양산", "삼성전자 HBM", "K-반도체"],
-    "thumb_copy": ["SK하이닉스 세계 최초", "HBM4E 양산 돌입"],
+    "kr_keywords": [
+      "SK하이닉스",
+      "HBM4E 양산",
+      "삼성전자 HBM",
+      "K-반도체"
+    ],
+    "thumb_copy": [
+      "SK하이닉스 세계 최초",
+      "HBM4E 양산 돌입"
+    ],
     "source_url": "https://en.yna.co.kr/view/AEN20261227000500320",
     "detected_at": "2026-12-27T19:28:00+09:00"
   },
@@ -71,8 +119,16 @@
     "category": "정치·국방",
     "title": "이재명 대통령 \"2030년대 중반까지 핵잠 건조해야…반드시 자력방위\"",
     "audio_point": "X(옛 트위터) 게시물에서 한미 실무자 간 핵연료 공급 협의 단계임을 밝히며 자력방위 의지 강조",
-    "kr_keywords": ["핵추진잠수함", "이재명 핵잠", "한미 핵연료 협의", "자력방위"],
-    "thumb_copy": ["\"반드시 자력방위\"", "핵잠 2030년대 중반 목표"],
+    "kr_keywords": [
+      "핵추진잠수함",
+      "이재명 핵잠",
+      "한미 핵연료 협의",
+      "자력방위"
+    ],
+    "thumb_copy": [
+      "\"반드시 자력방위\"",
+      "핵잠 2030년대 중반 목표"
+    ],
     "source_url": "https://www.yna.co.kr/view/AKR20261227050400001",
     "detected_at": "2026-12-27T19:28:00+09:00"
   },
@@ -82,8 +138,16 @@
     "category": "경제·부동산",
     "title": "이재명 대통령 \"집값 경착륙해도 시장 개입 않을 것…부동산투기 청산\"",
     "audio_point": "SNS에서 실질가치 이하 하락 전 시장 불개입 원칙과 미분양분 공적임대 매수·지방이전 계획 발언",
-    "kr_keywords": ["서울 집값 하락", "부동산 정책", "강남 집값", "미분양 매입"],
-    "thumb_copy": ["\"경착륙해도 개입 안 해\"", "부동산 판 흔들리나"],
+    "kr_keywords": [
+      "서울 집값 하락",
+      "부동산 정책",
+      "강남 집값",
+      "미분양 매입"
+    ],
+    "thumb_copy": [
+      "\"경착륙해도 개입 안 해\"",
+      "부동산 판 흔들리나"
+    ],
     "source_url": "https://www.yonhapnewstv.co.kr/news/AKR20261227183112EjP",
     "detected_at": "2026-12-27T19:28:00+09:00"
   },
@@ -93,8 +157,16 @@
     "category": "정치·시사이슈",
     "title": "국민의힘 장동혁 대표, 탄핵 반대 도보투쟁 나흘째 안양 범계역 기자회견",
     "audio_point": "범계역 시국선언·기자회견에서 중고생 국회 집회 언급 및 당내 비판 세력 향한 공개 발언",
-    "kr_keywords": ["조희대 탄핵", "장동혁 도보투쟁", "국힘 시국선언", "연말 정국"],
-    "thumb_copy": ["강설 속 도보투쟁 나흘째", "정국 한파 절정"],
+    "kr_keywords": [
+      "조희대 탄핵",
+      "장동혁 도보투쟁",
+      "국힘 시국선언",
+      "연말 정국"
+    ],
+    "thumb_copy": [
+      "강설 속 도보투쟁 나흘째",
+      "정국 한파 절정"
+    ],
     "source_url": "https://www.yna.co.kr/view/AKR20261227038151001",
     "detected_at": "2026-12-27T19:28:00+09:00"
   },
@@ -104,9 +176,131 @@
     "category": "문화·역사",
     "title": "단종 소재 영화 'The King's Warden' 1,693만 관객 돌파·역대 매출 1위",
     "audio_point": "장항준 감독이 데뷔 24년 만에 역대 박스오피스 매출 1위 기록, 리센느 '거제, 야후!' 역주행과 함께 2026 K-컬처 결산 화제",
-    "kr_keywords": ["장항준 천만영화", "단종 영화", "역대 매출 1위", "리센느 역주행"],
-    "thumb_copy": ["1,693만 매출 역대 1위", "단종 이야기가 터졌다"],
+    "kr_keywords": [
+      "장항준 천만영화",
+      "단종 영화",
+      "역대 매출 1위",
+      "리센느 역주행"
+    ],
+    "thumb_copy": [
+      "1,693만 매출 역대 1위",
+      "단종 이야기가 터졌다"
+    ],
     "source_url": "https://www.mk.co.kr/en/society/12243615",
     "detected_at": "2026-12-27T19:28:00+09:00"
+  },
+  {
+    "id": "2026-12-27-11",
+    "region": "overseas",
+    "category": "국제·안보",
+    "title": "이란 원자력청장 \"핵 활동 속도·규모 축소 없다, 이전보다 더 강하다\"",
+    "audio_point": "모하마드 에슬라미 이란 원자력청장이 국영매체에 핵 활동 지속을 밝혔고, 혁명수비대 대변인은 중동 내 미 AI 인프라·원유 생산 중단 위협 발언",
+    "kr_keywords": [
+      "이란 핵 협상",
+      "호르무즈 해협 유조선",
+      "국제유가 전망",
+      "중동 전쟁"
+    ],
+    "thumb_copy": [
+      "이란 \"이전보다 더 강하다\"",
+      "핵·호르무즈 긴장 최고조"
+    ],
+    "source_url": "https://www.hindustantimes.com/world-news/stronger-than-before-iran-official-says-no-reduction-in-pace-or-scale-of-tehran-s-nuclear-activities-101798365534784.html",
+    "detected_at": "2026-12-27T21:28:00+09:00"
+  },
+  {
+    "id": "2026-12-27-12",
+    "region": "overseas",
+    "category": "경제·AI",
+    "title": "케빈 워시 미 연준 의장 \"AI 경제 파급 3가지 시나리오 모델링 시작\"",
+    "audio_point": "워시 연준 의장이 ①생산성 번영 ②대량실업 ③AI 투자 기대 미달 후 주가·경기 조정 등 3대 시나리오 검토 발언",
+    "kr_keywords": [
+      "연준 의장 AI 발언",
+      "케빈 워시",
+      "AI 대량실업",
+      "미국 금리 전망"
+    ],
+    "thumb_copy": [
+      "연준의 3가지 AI 시나리오",
+      "번영이냐 대량실업이냐"
+    ],
+    "source_url": "https://www.gmt8press.com/flash/detail/1618521",
+    "detected_at": "2026-12-27T21:28:00+09:00"
+  },
+  {
+    "id": "2026-12-27-13",
+    "region": "overseas",
+    "category": "스포츠·국제",
+    "title": "독일 연방총리실 \"우크라 평화 전까지 러시아·벨라루스 선수 복귀 정상화 불가\"",
+    "audio_point": "로날트 라우헤 독일 스포츠담당 정무차관이 dpa 인터뷰에서 EU 22차 제재·중립국기 개인 참가 원칙을 강조하며 올림픽 유치 우려 일축",
+    "kr_keywords": [
+      "러시아 올림픽 제재",
+      "EU 제재 22차",
+      "우크라이나 종전",
+      "국제스포츠 정치"
+    ],
+    "thumb_copy": [
+      "독일 \"러시아 복귀 불가\"",
+      "올림픽 제재 정면 돌파"
+    ],
+    "source_url": "https://news.eigeninfo.com/russia-ukraine/p/92621d4f-d189-4d5d-97d9-b1d0c9010c24",
+    "detected_at": "2026-12-27T21:28:00+09:00"
+  },
+  {
+    "id": "2026-12-27-14",
+    "region": "domestic",
+    "category": "정치·시사이슈",
+    "title": "이재명 대통령 \"권한은 의사에 반해 강제할 수 있는 힘\" vs 야권 \"독재 선언\"",
+    "audio_point": "대통령 X '권한과 정책' 글(한은 등 공공기관 지방이전 반발 겨냥)에 정점식 원내대표 국회 기자간담회·장동혁·한동훈 반발 이어져",
+    "kr_keywords": [
+      "한은 세종 이전",
+      "이재명 권한 발언",
+      "공공기관 지방이전",
+      "대법원장 탄핵"
+    ],
+    "thumb_copy": [
+      "\"권한은 강제하는 힘\"",
+      "여야 '독재' 공방 폭발"
+    ],
+    "source_url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270056",
+    "detected_at": "2026-12-27T21:28:00+09:00"
+  },
+  {
+    "id": "2026-12-27-15",
+    "region": "domestic",
+    "category": "경제·금융",
+    "title": "SK하이닉스 3분기 배당 14.1조(외국인 몫 약 7조) 앞두고 환율 1,330원대 변수",
+    "audio_point": "29일 예정 배당금 역송금 수요와 연말 수출업체 달러 매도 공방·신한투자증권 연구원 코멘트 분석",
+    "kr_keywords": [
+      "SK하이닉스 배당금",
+      "원달러 환율 전망",
+      "배당락일",
+      "외국인 역송금"
+    ],
+    "thumb_copy": [
+      "하이닉스 외국인 배당 7조",
+      "환율 1,330원대 흔들리나"
+    ],
+    "source_url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01092246645682784",
+    "detected_at": "2026-12-27T21:28:00+09:00"
+  },
+  {
+    "id": "2026-12-27-16",
+    "region": "domestic",
+    "category": "사회·시사이슈",
+    "title": "교복 입은 중·고생 2,100여 명 국회 앞 '조희대 대법원장 탄핵 규탄' 집회",
+    "audio_point": "29일 탄핵심판 첫 준비기일을 앞두고 대학가 22곳에 이어 청소년들이 여야 당사 앞 교복 행진 및 공동성명문 낭독",
+    "kr_keywords": [
+      "중고생 국회 집회",
+      "조희대 탄핵심판",
+      "삼권분립",
+      "29일 변론준비기일"
+    ],
+    "thumb_copy": [
+      "교복 입고 국회 앞 집결",
+      "탄핵 반대 2,100명 행진"
+    ],
+    "source_url": "https://www.mbn.co.kr/news/society/5238520",
+    "detected_at": "2026-12-27T21:28:00+09:00"
   }
 ]
