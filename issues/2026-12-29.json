@@ -126,5 +126,69 @@
     "thumb_copy": "\"탄핵 철회 주장하면 징계\"\n민주당 내부 경고 강공",
     "source_url": "https://www.seoul.co.kr/news/politics/2026/12/29/20261229001007",
     "detected_at": "2026-12-29T03:28:00+09:00"
+  },
+  {
+    "id": "2026-12-29-09",
+    "region": "overseas",
+    "category": "AI·법률",
+    "title": "로이터 단독: 前 OpenAI·Anthropic 연구원 법정 진술서 — \"안전기준이 머리핀·덕트테이프 수준\"",
+    "audio_point": "미 4개 주(로드아일랜드·켄터키·뉴햄프셔·뉴멕시코) 소송 제출 선서진술서 — 아모데이 내부 메모·GPT-5.6 Sol 경고 연구원 승진 누락 주장(양사 부인)",
+    "kr_keywords": [
+      "오픈AI 안전 논란",
+      "앤트로픽 법정 진술서",
+      "AI 개발 중단 소송",
+      "GPT-5.6 정렬"
+    ],
+    "thumb_copy": "\"AI 안전기준, 테이프 수준\"\n오픈AI·앤트로픽 전 직원 폭로",
+    "source_url": "https://www.cnbctv18.com/technology/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-20061772.htm",
+    "detected_at": "2026-12-29T05:28:00+09:00"
+  },
+  {
+    "id": "2026-12-29-10",
+    "region": "overseas",
+    "category": "AI·반도체",
+    "title": "세미애널리시스 \"2026년, 엔비디아 CUDA 해자 끝났다\" — 클로드, 3일 만에 AMD 칩 이식",
+    "audio_point": "SemiAnalysis 팟캐스트 원음 \"추론 영역 CUDA 독점 붕괴\" · 앤트로픽 공동창업자 톰 브라운 \"AI가 사람 없이 3일 만에 AMD 이식\"",
+    "kr_keywords": [
+      "엔비디아 CUDA 붕괴",
+      "AMD AI 칩",
+      "앤트로픽 클로드",
+      "반도체 독점 위협"
+    ],
+    "thumb_copy": "\"엔비디아 독점 끝났다\"\nAI가 3일 만에 AMD로 이식",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/nvidias-cuda-moat-ended-ai-200006255.html",
+    "detected_at": "2026-12-29T05:28:00+09:00"
+  },
+  {
+    "id": "2026-12-29-11",
+    "region": "overseas",
+    "category": "국제·군사",
+    "title": "[후속 속보] 트럼프 \"끝까지 갈 수도\" vs 쿠바 외교장관 \"대화 전무, 끝까지 싸울 것\"",
+    "audio_point": "AFP 보도 — 트럼프·루비오 \"쿠바 고위층과 접촉\" 주장 vs 로드리게스 쿠바 외교장관 \"어떤 협상도 없다\" 정면 부인 및 아바나 대사관 앞 군복 시위",
+    "kr_keywords": [
+      "트럼프 쿠바 전면전",
+      "루비오 쿠바 접촉 부인",
+      "쿠바 외교장관 발언",
+      "아바나 시위"
+    ],
+    "thumb_copy": "\"끝까지 갈 수도 있다\"\n쿠바 \"어떤 대화도 없다\"",
+    "source_url": "https://www.afp.com/en/trump-bombs-cuba-warns-could-go-all-way",
+    "detected_at": "2026-12-29T05:28:00+09:00"
+  },
+  {
+    "id": "2026-12-29-12",
+    "region": "overseas",
+    "category": "경제·증시",
+    "title": "뉴욕증시 약세 마감(다우 -0.02%·나스닥 -0.55%) — 희토류주 폭등(+23.6%)",
+    "audio_point": "로이터 마감 집계 — 쿠바 공습·대중 반도체법에 S&P500 -0.23%, Critical Metals +23.6%·USA Rare Earth +13.3% 급등(미 희토류 보복 우려)",
+    "kr_keywords": [
+      "뉴욕증시 마감",
+      "미국 희토류 관련주",
+      "대중 반도체 규제",
+      "나스닥 하락"
+    ],
+    "thumb_copy": "뉴욕증시 약세 속\n희토류 관련주 23% 폭등",
+    "source_url": "https://financialnewsletter.com/wall-street-dips-as-3/",
+    "detected_at": "2026-12-29T05:28:00+09:00"
   }
 ]
