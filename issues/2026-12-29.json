@@ -62,5 +62,69 @@
     "thumb_copy": "연말 본회의 '올스톱' 위기\n범여권까지 필리버스터 이탈",
     "source_url": "https://www.yna.co.kr/view/MYH20261229001000038",
     "detected_at": "2026-12-29T01:28:00+09:00"
+  },
+  {
+    "id": "2026-12-29-05",
+    "region": "overseas",
+    "category": "국제·외교",
+    "title": "[후속 속보] 구테흐스 유엔 사무총장 \"美 쿠바 공습은 국제법 위반\" — 안보리 긴급회의 소집 요구",
+    "audio_point": "안토니우 구테흐스 유엔 사무총장 기자회견 원음 \"유엔헌장 무력 사용 금지 위반\" vs 에르네스토 소베론 쿠바 대사 \"공격용 무기 개발 절대 없다\"",
+    "kr_keywords": [
+      "유엔 사무총장 쿠바 공습",
+      "안보리 긴급회의",
+      "국제법 위반 논란",
+      "트럼프 유엔 반박"
+    ],
+    "thumb_copy": "UN \"美 쿠바 공습 국제법 위반\"\n안보리 긴급회의 소집 요구",
+    "source_url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+    "detected_at": "2026-12-29T03:28:00+09:00"
+  },
+  {
+    "id": "2026-12-29-06",
+    "region": "overseas",
+    "category": "국제·군사",
+    "title": "호르무즈 해협 오만 해역서 유조선 또 피격(선원 1명 부상) — 트럼프, 이란 추가 타격 시사",
+    "audio_point": "UKMTO·Anadolu 29일 새벽 속보 — 정체불명 발사체 피격, 트럼프 \"이란 최종 국면·픽액스 마운틴 타격 가능\" vs 이란 \"제재·봉쇄 해제 전 협상 불가\"",
+    "kr_keywords": [
+      "호르무즈 유조선 피격",
+      "오만 해역 피격",
+      "트럼프 이란 공습",
+      "중동 유가 변수"
+    ],
+    "thumb_copy": "호르무즈서 유조선 또 피격\n트럼프 \"이란 최종 국면\"",
+    "source_url": "https://www.globekoreanews.com/news/live/iran-us/",
+    "detected_at": "2026-12-29T03:28:00+09:00"
+  },
+  {
+    "id": "2026-12-29-07",
+    "region": "overseas",
+    "category": "AI·보안",
+    "title": "구글 딥마인드, 최신 제미나이(Carbon·Neon) '암호 해독 악용' 차단 장치 긴급 도입",
+    "audio_point": "로이터 29일 보도 — NSA \"AI가 기존 암호체계에 중대 위협\" 경고 뒤 구글 딥마인드, 광범위 암호 약화 용도 금지·양자내성암호 전환 지원",
+    "kr_keywords": [
+      "구글 제미나이 보안",
+      "AI 암호 해독 경고",
+      "양자내성암호",
+      "비트코인 암호 위협"
+    ],
+    "thumb_copy": "AI 암호 해독 현실화?\n구글, 제미나이 긴급 차단",
+    "source_url": "https://www.manilatimes.net/2026/12/29/business/foreign-business/google-releases-gemini-safeguards/2498175",
+    "detected_at": "2026-12-29T03:28:00+09:00"
+  },
+  {
+    "id": "2026-12-29-08",
+    "region": "domestic",
+    "category": "정치·사법",
+    "title": "김민석 민주당 대표 \"당내 '조희대 탄핵 철회' 주장은 당론 위배…징계 가능\"",
+    "audio_point": "김민석 대표 MBC라디오 원음 발언 — 곽상언·이언주 등 철회 요구 겨냥 징계 시사, 대학가 반발엔 \"역풍 심각\" 인정(서울신문 29일)",
+    "kr_keywords": [
+      "김민석 탄핵 철회 징계",
+      "조희대 탄핵심판",
+      "민주당 내홍",
+      "곽상언 이언주"
+    ],
+    "thumb_copy": "\"탄핵 철회 주장하면 징계\"\n민주당 내부 경고 강공",
+    "source_url": "https://www.seoul.co.kr/news/politics/2026/12/29/20261229001007",
+    "detected_at": "2026-12-29T03:28:00+09:00"
   }
 ]
