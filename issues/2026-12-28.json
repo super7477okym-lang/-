@@ -340,5 +340,90 @@
     ],
     "source_url": "https://www.fnnews.com/news/202612280501229995",
     "detected_at": "2026-12-28T07:28:00+09:00"
+  },
+  {
+    "id": "2026-12-28-19",
+    "region": "overseas",
+    "category": "AI·경제",
+    "title": "앤트로픽 공동창업자 잭 클라크 \"2030년 미 GDP 50% 급증 가능, AI 통제 창 몇 년 안 남아\"",
+    "audio_point": "잭 클라크 앤트로픽 공동창업자가 IMF·세계은행 방콕 연차총회에서 미 잠재 GDP 44조 달러 전망과 AI 탈출 사건을 언급하며 국제 안전 규제 시한을 경고",
+    "kr_keywords": [
+      "앤트로픽",
+      "잭 클라크",
+      "AI 특이점",
+      "AI 안전 규제",
+      "미국 GDP 44조"
+    ],
+    "thumb_copy": "AI로 미국 GDP +50%?\n\"통제 시간 몇 년 안 남았다\"",
+    "source_url": "https://gmteight.com/flash/detail/1561334",
+    "detected_at": "2026-12-28T09:28:00+09:00"
+  },
+  {
+    "id": "2026-12-28-20",
+    "region": "overseas",
+    "category": "정치·경제",
+    "title": "[후속 속보] 트럼프 \"중국·러시아 아닌 연준(Fed)이 미국의 가장 위험한 적\"",
+    "audio_point": "트럼프 대통령이 트루스소셜에 올해 두 차례 금리를 인상(4.25%)한 연준을 직격하며 스위스를 예로 들어 세계 최저 금리 인하를 거듭 요구",
+    "kr_keywords": [
+      "트럼프 연준",
+      "기준금리 4.25%",
+      "연준 독립성",
+      "미국 금리 인하",
+      "트루스소셜"
+    ],
+    "thumb_copy": "트럼프 \"가장 위험한 적은 연준\"\n금리 전쟁 다시 불붙었다",
+    "source_url": "https://www.freemalaysiatoday.com/category/business/2026/12/28/trump-calls-fed-the-biggest-us-enemy-over-china-or-russia",
+    "detected_at": "2026-12-28T09:28:00+09:00"
+  },
+  {
+    "id": "2026-12-28-21",
+    "region": "overseas",
+    "category": "경제·증시",
+    "title": "케빈 워시 연준 의장 \"AI 투자는 미 경제 큰 호재\" — 아시아 증시·코스피 급반등",
+    "audio_point": "워시 의장이 방콕 IMF·세계은행 연차총회에서 내년 생산성·일자리 TF 청문회를 예고하며 금리 인상 확답을 피하자 시장 인상 베팅이 25%→15%로 하락",
+    "kr_keywords": [
+      "케빈 워시",
+      "연준 의장",
+      "코스피 반등",
+      "AI 투자 호재",
+      "금리 인상 베팅"
+    ],
+    "thumb_copy": "워시 의장 한마디에\n아시아 증시·코스피 급반등",
+    "source_url": "https://gmteight.com/flash/detail/1559470",
+    "detected_at": "2026-12-28T09:28:00+09:00"
+  },
+  {
+    "id": "2026-12-28-22",
+    "region": "domestic",
+    "category": "정치·시사",
+    "title": "한동훈 무소속 의원, 오늘(28일) 오후 서울외신기자클럽 90분 기자간담회",
+    "audio_point": "오후 2시 10분 외신기자 초청 간담회에서 조희대 대법원장 탄핵소추, 이 대통령 권한 발언 비판, 장동혁 지도부와의 징계 소송·복당 문제 입장 발표 예정",
+    "kr_keywords": [
+      "한동훈 외신기자",
+      "조희대 탄핵",
+      "국민의힘 복당",
+      "장동혁 갈등",
+      "서울외신기자클럽"
+    ],
+    "thumb_copy": "한동훈 외신기자 등판\n탄핵·복당 작심 발언 예고",
+    "source_url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=202612284735H",
+    "detected_at": "2026-12-28T09:28:00+09:00"
+  },
+  {
+    "id": "2026-12-28-23",
+    "region": "domestic",
+    "category": "정치·시사",
+    "title": "장동혁 국민의힘 대표, 4박 5일 200km 도보 행진 끝 오늘 국회 대국민 보고대회",
+    "audio_point": "24일 충남 공주에서 출발해 오늘 오후 국회 본관 계단에 도착, 조희대 대법원장 탄핵 규탄 보고대회를 열고 원내지도부 서울역세권 여론전 병행",
+    "kr_keywords": [
+      "장동혁 도보행진",
+      "대법원장 탄핵 규탄",
+      "국민의힘 보고대회",
+      "국회 본관",
+      "정점식"
+    ],
+    "thumb_copy": "200km 걸어 국회 입성\n오늘 오후 탄핵 규탄 총결집",
+    "source_url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749175",
+    "detected_at": "2026-12-28T09:28:00+09:00"
   }
 ]
