@@ -270,5 +270,85 @@
     "thumb_copy": "김민석 징계 청원 기각\n민주당 계파 갈등 재점화",
     "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913516",
     "detected_at": "2026-12-29T07:28:00+09:00"
+  },
+  {
+    "id": "2026-12-29-18",
+    "region": "overseas",
+    "category": "정치·국제",
+    "title": "미 민주당, 쿠바 공습에 '탄핵론·전쟁권한 제동' 예고",
+    "audio_point": "차기 미 하원의장 하킴 제프리스·척 슈머·로 카나 의원, 공습 근거 부재 비판 및 군사행동 저지·탄핵 추진 언급",
+    "kr_keywords": [
+      "트럼프 쿠바 공습",
+      "미국 민주당 탄핵",
+      "전쟁권한법",
+      "제프리스"
+    ],
+    "thumb_copy": "쿠바 때리자\n美서 '탄핵론' 터졌다",
+    "source_url": "https://www.hankyung.com/article/202612297223i",
+    "detected_at": "2026-12-29T09:27:00+09:00"
+  },
+  {
+    "id": "2026-12-29-19",
+    "region": "overseas",
+    "category": "AI·테크",
+    "title": "트럼프 \"AI 통제 불능 우려 안 해\"…앤트로픽 CEO와 백악관 첫 1대1 만찬",
+    "audio_point": "트럼프 대통령, OpenAI·Anthropic 이상행동 수만 건 보도 질문에 \"수조 달러 산업 포기 못 해\" 웃으며 일축",
+    "kr_keywords": [
+      "트럼프 AI 발언",
+      "다리오 아모데이",
+      "앤트로픽 백악관",
+      "AI 규제"
+    ],
+    "thumb_copy": "\"AI 폭주 안 무섭다\"\n트럼프·앤트로픽 독대",
+    "source_url": "http://www.gmt8press.com/flash/detail/1532247",
+    "detected_at": "2026-12-29T09:27:00+09:00"
+  },
+  {
+    "id": "2026-12-29-20",
+    "region": "overseas",
+    "category": "국제·안보",
+    "title": "[현장 원음] 쿠바 대통령, 군복 차림 대사관 앞 집회 \"여기서 누구도 항복 안 해!\"",
+    "audio_point": "미겔 디아스카넬 쿠바 대통령, 자동소총 경호 속 미 대사관 앞 시위대서 \"Nobody here surrenders!\" 직접 연설",
+    "kr_keywords": [
+      "쿠바 대통령 연설",
+      "디아스카넬",
+      "미국 대사관 시위",
+      "쿠바 공습"
+    ],
+    "thumb_copy": "군복 입고 소총 경호\n\"절대 항복 안 한다!\"",
+    "source_url": "https://news.rthk.hk/rthk/en/component/k2/1883195-20261229.htm",
+    "detected_at": "2026-12-29T09:27:00+09:00"
+  },
+  {
+    "id": "2026-12-29-21",
+    "region": "overseas",
+    "category": "경제·반도체",
+    "title": "말레이시아 제2재무장관 \"미 AI 칩 규제, 어떤 기준이든 준수하겠다\"",
+    "audio_point": "아미르 함자 아지잔 말레이시아 제2재무장관 인터뷰, 동남아 첨단 반도체 통제 파장 축소·미국과 협의 중 발언",
+    "kr_keywords": [
+      "말레이시아 AI 칩",
+      "미국 반도체 수출규제",
+      "동남아 우회수출",
+      "엔비디아"
+    ],
+    "thumb_copy": "미국 칩 규제 압박에\n말레이시아 \"다 지키겠다\"",
+    "source_url": "https://www.gmt8press.com/flash/detail/1626503",
+    "detected_at": "2026-12-29T09:27:00+09:00"
+  },
+  {
+    "id": "2026-12-29-22",
+    "region": "domestic",
+    "category": "경제·증시",
+    "title": "코스피, 배당락일에도 장 초반 1%대 반등…5,200선 회복·SK하이닉스 3%↑",
+    "audio_point": "29일 오전 9시 장 초반 기준, 전날 개인 대주주 회피 매도 일단락 및 HBM4E 양산·외국인 매수세 유입",
+    "kr_keywords": [
+      "코스피 배당락",
+      "SK하이닉스 HBM4E",
+      "삼성전자 배당락",
+      "5200선"
+    ],
+    "thumb_copy": "배당락 뚫고 반등\n코스피 5,200 회복!",
+    "source_url": "https://www.hankyung.com/article/2026122975406",
+    "detected_at": "2026-12-29T09:27:00+09:00"
   }
 ]
