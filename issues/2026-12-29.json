@@ -674,5 +674,101 @@
     "thumb_copy": "배당락·공습 악재 다 씹었다!\n코스닥 3.27% 폭등·환율 1,330원",
     "source_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284896",
     "detected_at": "2026-12-29T17:27:00+09:00"
+  },
+  {
+    "id": "2026-12-29-43",
+    "region": "overseas",
+    "category": "정치·외교",
+    "title": "[후속 반전] 영국 외무장관 \"美 쿠바 공습 지지 못 해…국제법 근거 못 봐\" · 크렘린 \"사전 통보 없었다\"",
+    "audio_point": "에드 밀리밴드 영국 외무장관 공식 발언 및 드미트리 페스코프 크렘린 대변인 브리핑(가디언 라이브)",
+    "kr_keywords": [
+      "영국 외무장관",
+      "에드 밀리밴드",
+      "쿠바 공습 반대",
+      "크렘린 페스코프"
+    ],
+    "thumb_copy": "동맹 영국도 등 돌렸다\n\"美 쿠바 공습 지지 못 한다\"",
+    "source_url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+    "detected_at": "2026-12-29T19:27:00+09:00"
+  },
+  {
+    "id": "2026-12-29-44",
+    "region": "overseas",
+    "category": "과학·AI·문화",
+    "title": "WP 특집 'AI가 수학을 깨뜨린 해' — 테렌스 타오 \"기초 흔드는 위기 온다\" 경고",
+    "audio_point": "세계수학자대회(ICM) 테렌스 타오 UCLA 교수 강연 경고와 오픈AI 기하학 난제 해결 보도(워싱턴포스트)",
+    "kr_keywords": [
+      "테렌스 타오",
+      "AI 수학",
+      "오픈AI 난제 해결",
+      "세계수학자대회"
+    ],
+    "thumb_copy": "천재 수학자도 경고했다\n\"AI가 수학의 기초를 흔든다\"",
+    "source_url": "https://www.washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics/",
+    "detected_at": "2026-12-29T19:27:00+09:00"
+  },
+  {
+    "id": "2026-12-29-45",
+    "region": "overseas",
+    "category": "AI·테크",
+    "title": "엔비디아 \"내년 매개변수 2조 개 초대형 AI 출시\" — 딥시크 V4프로(1.6조)보다 25% 커",
+    "audio_point": "조지 그리고레프 엔비디아 사전학습 연구원 인터뷰(한국경제) — 활성 매개변수 1,000억 개 규모 개방형 모델 예고",
+    "kr_keywords": [
+      "엔비디아 초대형 AI",
+      "매개변수 2조",
+      "딥시크 V4프로",
+      "오픈AI 대항마"
+    ],
+    "thumb_copy": "딥시크보다 25% 더 크다!\n엔비디아 '2조 AI' 전면전 선포",
+    "source_url": "https://www.hankyung.com/article/2026122991031",
+    "detected_at": "2026-12-29T19:27:00+09:00"
+  },
+  {
+    "id": "2026-12-29-46",
+    "region": "domestic",
+    "category": "정치·국회",
+    "title": "정점식 \"법사위 열어 曺탄핵취소안 올리면 필버 중단\" vs 한병도 '31일 자정까지 로텐더홀 농성'",
+    "audio_point": "29일 오후 국회 긴급 브리핑 맞불 발언 — 한병도 원내대표 숙식농성 vs 정점식 원내대표 조건부 철회 요구",
+    "kr_keywords": [
+      "정점식",
+      "한병도",
+      "필리버스터 철회",
+      "조희대 탄핵 취소 결의안"
+    ],
+    "thumb_copy": "\"탄핵취소 올리면 멈춘다\"\n국회 밤샘 농성·필버 정면충돌",
+    "source_url": "https://www.yna.co.kr/view/AKR20261229162700001",
+    "detected_at": "2026-12-29T19:27:00+09:00"
+  },
+  {
+    "id": "2026-12-29-47",
+    "region": "domestic",
+    "category": "사회·국뽕",
+    "title": "문체부 '2026 한국인의 의식·가치관 조사' — 국민 90% \"한국인이라 자부심\" · 北 비우호 58% 역대 최고",
+    "audio_point": "문화체육관광부 29일 발표 제10차 가치관 조사 결과(매년 조사로 전환 후 첫 발표)",
+    "kr_keywords": [
+      "한국인 자부심 90%",
+      "의식 가치관 조사",
+      "북한 비우호 역대 최고",
+      "문체부"
+    ],
+    "thumb_copy": "국민 10명 중 9명 \"자부심\"\n북한 비우호 인식은 역대 최고!",
+    "source_url": "https://www.yna.co.kr/view/AKR20261229085800005",
+    "detected_at": "2026-12-29T19:27:00+09:00"
+  },
+  {
+    "id": "2026-12-29-48",
+    "region": "domestic",
+    "category": "사회·재난",
+    "title": "진도 충돌 유조선 유출 벙커C유, 사고 나흘 만에 제주 유입 — 구좌읍 월정리·행원리 해안 오염",
+    "audio_point": "제주도·제주해경 29일 현장 발표 — 세화항 앞 해상 3km에서 발견된 기름 덩어리가 동부 해안가로 확산",
+    "kr_keywords": [
+      "제주 기름 유출",
+      "진도 유조선 충돌",
+      "벙커C유",
+      "구좌읍 해안 오염"
+    ],
+    "thumb_copy": "제주 바다가 검게 물들었다\n진도 유조선 기름 4일 만에 상륙",
+    "source_url": "https://www.yna.co.kr/view/AKR20261229066151056",
+    "detected_at": "2026-12-29T19:27:00+09:00"
   }
 ]
