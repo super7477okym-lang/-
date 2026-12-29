@@ -236,5 +236,85 @@
     "thumb_copy": "통과한 민생법도 무효 위기?\n여당 \"필리버스터 제도 손본다\"",
     "source_url": "https://www.dt.co.kr/article/12103105",
     "detected_at": "2026-12-30T05:27:00+09:00"
+  },
+  {
+    "id": "2026-12-30-16",
+    "region": "overseas",
+    "category": "AI·보안",
+    "title": "[후속 속보] FBI, 구글 '제미나이 4 카본·하이드로젠' 해킹 수사…FT \"실리콘밸리 사상 첫 AI 코드 도난\"",
+    "audio_point": "Decrypt·FT·SCMP 보도 — 전 FBI 사이버부국장 신시아 카이저 \"중국·러시아가 배후일 가능성\" 및 모델 가중치(weights) 유출 여부가 핵심 쟁점",
+    "kr_keywords": [
+      "FBI 구글 해킹 수사",
+      "제미나이4 카본",
+      "AI 모델 가중치 유출",
+      "중국 해킹 의혹"
+    ],
+    "thumb_copy": "FBI까지 등판한 구글 해킹!\n'AI 핵심 두뇌' 털렸나 초비상",
+    "source_url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+    "detected_at": "2026-12-30T07:27:00+09:00"
+  },
+  {
+    "id": "2026-12-30-17",
+    "region": "overseas",
+    "category": "금융·증시",
+    "title": "[마감 시황] 뉴욕증시 이틀째 하락(다우 -0.05%·S&P -0.34%·나스닥 -0.61%)…국채금리 9일 연속 상승에 '산타 랠리' 실종",
+    "audio_point": "MarketWatch·Reuters 마감 보도 — 미 10년물 5.063%·브렌트유 89.37달러(-0.87%)·금 3,549달러(-1.08%)·마이크론 -4.5%·알파벳 -1.6%",
+    "kr_keywords": [
+      "뉴욕증시 마감",
+      "미국 국채금리 9일 연속",
+      "산타랠리 실종",
+      "마이크론 하락"
+    ],
+    "thumb_copy": "금리 9일째 폭등, 산타 랠리 실종!\n나스닥 -0.61%·마이크론 4.5% 급락",
+    "source_url": "https://www.marketwatch.com/story/u-s-stocks-fall-amid-higher-yields-light-trading-update-89bdef52",
+    "detected_at": "2026-12-30T07:27:00+09:00"
+  },
+  {
+    "id": "2026-12-30-18",
+    "region": "domestic",
+    "category": "경제·증시",
+    "title": "오늘(30일) 국내 증시 폐장(내일 휴장·1월 4일 10시 개장)…11월 산업활동동향·3분기 GRDP 발표 주목",
+    "audio_point": "YTN 30일 경제 캘린더 — 10월 생산·소비·투자 '트리플 감소' 이후 11월 회복 여부와 수도권(2.0%) vs 비수도권(0.2%) 성장 격차 관심",
+    "kr_keywords": [
+      "국내 증시 폐장일",
+      "1월 4일 증시 개장",
+      "산업활동동향",
+      "실질 GRDP"
+    ],
+    "thumb_copy": "오늘 한국 증시 마지막 날!\n내일 휴장·새해 첫 개장은 1월 4일",
+    "source_url": "https://www.ytn.co.kr/_ln/0102_202612300525465126",
+    "detected_at": "2026-12-30T07:27:00+09:00"
+  },
+  {
+    "id": "2026-12-30-19",
+    "region": "domestic",
+    "category": "사회·안전",
+    "title": "국토부 사조위 \"서소문고가 붕괴, 강선 최대 96% 부식·임의 공법 변경 겹친 인재\"…수사 자료 이첩",
+    "audio_point": "국토교통부 건설사고조사위원회 공식 발표 — 1966년 개통 교량의 강선 단면적 84~96% 손실 및 설계와 다른 해체 절단이 원인",
+    "kr_keywords": [
+      "서소문고가 붕괴 원인",
+      "강선 96% 부식",
+      "국토부 사조위",
+      "해체공사 인재"
+    ],
+    "thumb_copy": "강선 96% 부식된 채 뜯었다!\n서소문고가 붕괴 '충격 조사 결과'",
+    "source_url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908497",
+    "detected_at": "2026-12-30T07:27:00+09:00"
+  },
+  {
+    "id": "2026-12-30-20",
+    "region": "domestic",
+    "category": "사회·AI",
+    "title": "법무부 출입국 사이트 3곳 해킹 '외국인 40만 명 정보 유출' + AI 여파 대기업 신입 채용 45% 급감",
+    "audio_point": "30일 아침 브리핑 종합 — 하이코리아 등 여권·사증 39.8만 건 유출 추정 및 대기업·중견기업 신입 공고 1년 새 반토막",
+    "kr_keywords": [
+      "법무부 출입국 해킹",
+      "외국인 40만 유출",
+      "대기업 신입 채용 급감",
+      "AI 일자리"
+    ],
+    "thumb_copy": "법무부 해킹 40만 명 유출!\n대기업 신입 채용도 45% 급감",
+    "source_url": "https://www.ssukssak.co.kr/briefing/20261230/am",
+    "detected_at": "2026-12-30T07:27:00+09:00"
   }
 ]
