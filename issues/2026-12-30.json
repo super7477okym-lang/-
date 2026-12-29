@@ -1,0 +1,80 @@
+[
+  {
+    "id": "2026-12-30-01",
+    "region": "overseas",
+    "category": "외교·안보",
+    "title": "[후속 속보] 유엔 안보리 쿠바 공습 긴급회의 — 구테흐스 퇴임 직전 \"힘의 법 아닌 법의 힘\" vs 미 대사 \"모든 옵션 테이블 위\"",
+    "audio_point": "UN 안보리 생중계(스트레이츠 타임스) — 구테흐스 유엔 사무총장 고별 경고·마이크 왈츠 미 대사·왕이 중국 외교부장 발언",
+    "kr_keywords": [
+      "유엔 안보리 쿠바",
+      "구테흐스 연설",
+      "마이크 왈츠",
+      "국제법 위반"
+    ],
+    "thumb_copy": "안보리 정면충돌!\n\"법의 힘\" vs \"모든 옵션 열려\"",
+    "source_url": "https://www.straitstimes.com/world/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes",
+    "detected_at": "2026-12-30T01:27:00+09:00"
+  },
+  {
+    "id": "2026-12-30-02",
+    "region": "overseas",
+    "category": "경제·테크",
+    "title": "미 빅테크 6곳 올해 회사채 2,310억 달러 발행(작년 2.5배)…AI 차입이 국채금리 자극 + 테슬라 도어핸들 조사 370만 대 확대",
+    "audio_point": "Pivot and Flow Daily 프리마켓 브리핑 — 알파벳·아마존 등 AI 인프라 채권 발행 급증과 NHTSA 테슬라 갇힘 신고 29건 조사 확대",
+    "kr_keywords": [
+      "빅테크 회사채 급증",
+      "AI 투자 금리",
+      "테슬라 도어핸들 리콜 조사"
+    ],
+    "thumb_copy": "빅테크 빚만 2,310억 달러!\n테슬라 370만 대 조사 확대",
+    "source_url": "https://www.pivotandflowdaily.com/p/december-29th-pre-market-ai-borrowing-is-helping-push-interest-rates-up",
+    "detected_at": "2026-12-30T01:27:00+09:00"
+  },
+  {
+    "id": "2026-12-30-03",
+    "region": "overseas",
+    "category": "금융·증시",
+    "title": "시장 \"1월 연준 금리 인상 확률 80%+\"…AI 투자 자금, 반도체에서 사이버보안으로 순환매",
+    "audio_point": "XTB 리서치 디렉터 캐슬린 브룩스(FXStreet) 코멘트 — 중동 유가·연준 긴축 속 샌디스크·델·팔로알토 등 S&P500 주도주 변화",
+    "kr_keywords": [
+      "연준 1월 금리 인상",
+      "미국 금리 4.5%",
+      "AI 사이버보안 수혜주"
+    ],
+    "thumb_copy": "1월 또 금리 올리나?\n반도체 다음 AI 돈줄은 여기!",
+    "source_url": "https://www.fxstreet.com/analysis/whats-driving-markets-as-we-move-into-the-end-of-the-year-202612291440",
+    "detected_at": "2026-12-30T01:27:00+09:00"
+  },
+  {
+    "id": "2026-12-30-04",
+    "region": "domestic",
+    "category": "경제·복지",
+    "title": "필리버스터 대치로 '아동기본수당 월 20만 원·아이맞이 1,000만 원' 연내 처리 불투명…\"2026년생도 20만 원\" 법안 발의",
+    "audio_point": "베이비뉴스 국회 보도 — 2027년 1월 출생아만 월 20만 원 격차 논란 속 문진석 의원 기존 아동수당 인상 개정안 발의",
+    "kr_keywords": [
+      "아동기본수당 월 20만원",
+      "아이맞이지원금 1000만원",
+      "2026년생 아동수당",
+      "출생연도 차별"
+    ],
+    "thumb_copy": "하루 차이로 매달 10만 원 손해?\n아동수당 20만 원 연내 무산 위기",
+    "source_url": "https://www.ibabynews.com/news/articleView.html?idxno=159194",
+    "detected_at": "2026-12-30T01:27:00+09:00"
+  },
+  {
+    "id": "2026-12-30-05",
+    "region": "domestic",
+    "category": "정치·사회",
+    "title": "김민석 \"조희대 탄핵 앞장 의원 총선 가점\" 시사에 정청래·임종석·친문계 공개 반발 — \"기분 따라 가점 주나\"",
+    "audio_point": "30일 자정 연합뉴스TV 리포트 — 김민석 민주당 대표 '다른 길 없다' 현장 육성과 비공개 의총·당내 원로 직격 발언",
+    "kr_keywords": [
+      "김민석 총선 가점",
+      "정청래 반발",
+      "임종석 조희대 탄핵",
+      "민주당 내홍"
+    ],
+    "thumb_copy": "\"탄핵 앞장서면 공천 가점\"\n여당 안에서도 \"기분 따라 주나\"",
+    "source_url": "https://www.yna.co.kr/view/MYH20261230000100038",
+    "detected_at": "2026-12-30T01:27:00+09:00"
+  }
+]
