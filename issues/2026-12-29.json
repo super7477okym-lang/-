@@ -350,5 +350,85 @@
     "thumb_copy": "배당락 뚫고 반등\n코스피 5,200 회복!",
     "source_url": "https://www.hankyung.com/article/2026122975406",
     "detected_at": "2026-12-29T09:27:00+09:00"
+  },
+  {
+    "id": "2026-12-29-23",
+    "region": "domestic",
+    "category": "AI·정치",
+    "title": "이재명 대통령 \"AI 역량 없으면 지배당해…독자 생태계 구축 필수\"",
+    "audio_point": "29일 청와대 국무회의 모두발언, 모두AI(MOAI) '백일 안 된 보물' 비유 및 경로당·학교 AI 교육 일자리 제안",
+    "kr_keywords": [
+      "이재명 AI",
+      "모두AI",
+      "소버린AI",
+      "국무회의 발언"
+    ],
+    "thumb_copy": "\"AI 없으면 지배당한다\"\n대통령의 소버린AI 경고",
+    "source_url": "https://en.fnnews.com/news/202612291037571093",
+    "detected_at": "2026-12-29T11:27:00+09:00"
+  },
+  {
+    "id": "2026-12-29-24",
+    "region": "overseas",
+    "category": "국제·정치",
+    "title": "브라질 룰라, 81세 사상 첫 4선 취임 앞두고 트럼프와 정면 충돌",
+    "audio_point": "다음 주 취임 앞두고 브라질 쿠바 공습 규탄 vs 트럼프 '부정선거' 주장·볼소나루 망명 대립 부각",
+    "kr_keywords": [
+      "룰라 4선",
+      "트럼프 브라질",
+      "중남미 갈등",
+      "쿠바 공습"
+    ],
+    "thumb_copy": "81세 룰라 4선 취임\n트럼프와 정면충돌!",
+    "source_url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/trump-economy-brazil-lula/",
+    "detected_at": "2026-12-29T11:27:00+09:00"
+  },
+  {
+    "id": "2026-12-29-25",
+    "region": "overseas",
+    "category": "경제·반도체",
+    "title": "미 국방부, 중국 창신메모리(CXMT) '군사기업' 제외…중은 로봇 수출통제",
+    "audio_point": "MTN 뉴스프레소, 법원 판결 근거 CXMT 제외(장비 규제 유지)·중국의 고성능 보행로봇 수출통제 시행 보도",
+    "kr_keywords": [
+      "창신메모리 CXMT",
+      "미국 군사기업 제외",
+      "중국 로봇 수출통제",
+      "SK하이닉스"
+    ],
+    "thumb_copy": "美 블랙리스트서 뺀 CXMT\n中은 로봇까지 막았다",
+    "source_url": "https://news.mtn.co.kr/article/2026122910195635543",
+    "detected_at": "2026-12-29T11:27:00+09:00"
+  },
+  {
+    "id": "2026-12-29-26",
+    "region": "overseas",
+    "category": "AI·보안",
+    "title": "중국 전인대, AI법 초안 첫 심의…3대 국유은행 보안예산 10~15% 증액",
+    "audio_point": "신화·로이터 보도, 연말 10개국 은행·중 50개 결제망 AI 해킹 피해 직후 규제 법안·암호 강화 착수",
+    "kr_keywords": [
+      "중국 AI법",
+      "AI 해킹",
+      "금융 보안",
+      "전인대 상무위"
+    ],
+    "thumb_copy": "결제망 50곳 뚫린 中\nAI법 심의·보안비 급증",
+    "source_url": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/daily-buzz-29-december-2026-gno5w64m",
+    "detected_at": "2026-12-29T11:27:00+09:00"
+  },
+  {
+    "id": "2026-12-29-27",
+    "region": "domestic",
+    "category": "정치·국회",
+    "title": "한병도 원내대표 \"필리버스터 철회 마지막 기회…일몰 소급 불가\"",
+    "audio_point": "29일 오전 민주당 원내대책회의 발언, 오후 2시 본회의 앞 청년고용법·지방세특례법 처리 촉구",
+    "kr_keywords": [
+      "한병도 원내대표",
+      "국회 본회의",
+      "일몰법 8건",
+      "필리버스터"
+    ],
+    "thumb_copy": "오늘 오후 2시 최후담판\n\"일몰법 해 넘기면 끝\"",
+    "source_url": "https://www.seoul.co.kr/news/politics/2026/12/29/20261229500045",
+    "detected_at": "2026-12-29T11:27:00+09:00"
   }
 ]
