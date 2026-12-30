@@ -572,5 +572,85 @@
     "thumb_copy": "오늘 오후 YTN 최대주주 취소 심의! / 野 \"명백한 방송 찬탈·개미 28조 국조\"",
     "source_url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03522726645683768",
     "detected_at": "2026-12-30T13:27:22+09:00"
+  },
+  {
+    "id": "2026-12-30-37",
+    "region": "overseas",
+    "category": "지정학·에너지",
+    "title": "후티, 사우디 얀부·자잔·나즈란 공격 주장 + 홍해 7개 항구 경고…유가는 美 재고 급증에 하락",
+    "audio_point": "FXStreet·API 집계 — 미 원유재고 850만 배럴 급증(예상 -210만)에 WTI 77달러대 하락, 필립노바 애널리스트 \"펀더멘털은 하락, 지정학은 변수\"",
+    "kr_keywords": [
+      "후티 사우디 공격",
+      "미국 원유재고 급증",
+      "WTI 국제유가",
+      "홍해 에너지 리스크"
+    ],
+    "thumb_copy": "사우디 석유시설 공격인데 유가 하락? / 美 원유재고 850만 배럴 '반전'",
+    "source_url": "https://www.fxstreet.com/news/wti-declines-below-7800-as-us-crude-stockpiles-surge-despite-saudi-attacks-cuba-tensions-202612300615",
+    "detected_at": "2026-12-30T15:27:22+09:00"
+  },
+  {
+    "id": "2026-12-30-38",
+    "region": "overseas",
+    "category": "지정학·전쟁",
+    "title": "[후속 속보] 러시아, 새해 휴전 직전 키이우 탄도미사일 공습(1명 사망·3명 부상)",
+    "audio_point": "젤렌스키 저녁 연설 원음 \"미사일 경보 유의, 서로 도와라\" — 31일 새해 48시간 휴전 앞두고 키이우 사회복지시설 피격·보리스필 1명 사망",
+    "kr_keywords": [
+      "러시아 키이우 공습",
+      "우크라이나 새해 휴전",
+      "젤렌스키 경보",
+      "탄도미사일 피격"
+    ],
+    "thumb_copy": "휴전 직전 키이우 탄도미사일 강타! / 젤렌스키 \"미사일 경보 꼭 지켜라\"",
+    "source_url": "https://pollar.news/en/brief/2026-12-30/morning",
+    "detected_at": "2026-12-30T15:27:22+09:00"
+  },
+  {
+    "id": "2026-12-30-39",
+    "region": "overseas",
+    "category": "테크·규제",
+    "title": "네덜란드 법원, '사생활 침해' 이유로 메타 스마트글라스 판매 즉각 금지·AI 학습 차단",
+    "audio_point": "AP 보도 — 헤이그 법원 \"카메라 내장 글라스의 대규모·구조적 사생활 침해\" 판단, 세계 700만 대 팔린 메타 글라스 판매 금지 및 현지 주민 영상 AI 학습 불허",
+    "kr_keywords": [
+      "메타 스마트글라스 판매금지",
+      "네덜란드 법원 판결",
+      "AI 학습 프라이버시",
+      "웨어러블 규제"
+    ],
+    "thumb_copy": "700만 대 팔린 메타 안경, 네덜란드 퇴출! / \"사생활 침해·AI 학습 전면 금지\"",
+    "source_url": "https://www.rutlandherald.com/news/business/ap-technology-summarybrief-at-12-04-a-m-est/article_aa8ea9ec-dffa-5518-84c3-f4826dbc3dd0.html",
+    "detected_at": "2026-12-30T15:27:22+09:00"
+  },
+  {
+    "id": "2026-12-30-40",
+    "region": "domestic",
+    "category": "경제·플랫폼",
+    "title": "공정위, 네이버파이낸셜·두나무 기업결합 최종 불허…\"독과점 우려\"",
+    "audio_point": "연합뉴스TV 뉴스현장 보도 — 간편결제·가상자산거래소 1위 결합에 따른 시장 경쟁 제한 우려로 13개월 만에 금지 결정",
+    "kr_keywords": [
+      "네이버 두나무 합병 불허",
+      "공정위 기업결합 금지",
+      "업비트 네이버파이낸셜",
+      "핀테크 독과점"
+    ],
+    "thumb_copy": "네이버·두나무 20조 결합 최종 불허! / 공정위 \"시장 1위 독과점 못 넘긴다\"",
+    "source_url": "https://www.yna.co.kr/view/MYH20261230009100038",
+    "detected_at": "2026-12-30T15:27:22+09:00"
+  },
+  {
+    "id": "2026-12-30-41",
+    "region": "domestic",
+    "category": "정치·사법",
+    "title": "탄핵소추단 \"조희대 측, 헌재 첫 준비기일서 거의 묵비권\"…이 대통령 \"양극화 완화가 핵심\"",
+    "audio_point": "노종면 더불어민주당 의원 국회 기자간담회 원음 \"답할 수 없다 반복, 거의 묵비권 수준\" + 이재명 대통령 X 발언 \"객관 지표 개선됐지만 체감 아직\"",
+    "kr_keywords": [
+      "조희대 탄핵소추단 간담회",
+      "헌재 준비기일 묵비권",
+      "노종면 기자간담회",
+      "이재명 양극화 SNS"
+    ],
+    "thumb_copy": "탄핵소추단 \"조희대 측, 거의 묵비권!\" / 감사원 문건 놓고 정면 충돌",
+    "source_url": "https://www.yna.co.kr/view/AKR20261230111900011",
+    "detected_at": "2026-12-30T15:27:22+09:00"
   }
 ]
