@@ -892,5 +892,85 @@
     "thumb_copy": "국회 \"민생 인질극\" vs \"가짜뉴스\"! / 31일 자정 코앞 막판 충돌",
     "source_url": "https://www.fnnews.com/news/202612301940189311",
     "detected_at": "2026-12-30T21:27:22+09:00"
+  },
+  {
+    "id": "2026-12-30-57",
+    "region": "overseas",
+    "category": "지정학·쿠바",
+    "title": "[라디오 원음] 쿠바 대통령 디아스카넬 \"항복? 절대 없다\"…드론 대미 위협 전면 부인",
+    "audio_point": "쿠바 국영 Radio Rebelde 인터뷰 — \"항복은 독립·주권 배신, 드론 대부분 상업용으로 미국 위협한 적 없다\" + 외교장관 \"범죄적 침략\"",
+    "kr_keywords": [
+      "디아스카넬 항복 없다",
+      "쿠바 드론 반박",
+      "미 쿠바 긴장",
+      "Radio Rebelde"
+    ],
+    "thumb_copy": "쿠바 대통령 \"항복? 절대 없다!\" / \"드론은 상업용, 美 위협한 적 없어\"",
+    "source_url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates?page=with%3Ablock-6b34d6f28f080826ee1d73e7",
+    "detected_at": "2026-12-30T23:27:22+09:00"
+  },
+  {
+    "id": "2026-12-30-58",
+    "region": "overseas",
+    "category": "지정학·중동",
+    "title": "[후속 속보] 밴스 부통령, 이스라엘과 3시간 이란 협의…네타냐후 측 \"쿠바 위협 논의한 적 없다\"",
+    "audio_point": "신시내티 회동·이스라엘 총리실 발표 — 트럼프의 대이란 대규모 작전 재개 검토 속 3시간 밀담, 네타냐후 측은 '이스라엘 정보 브리핑설'에 선 그어",
+    "kr_keywords": [
+      "밴스 이스라엘 이란 회동",
+      "네타냐후 쿠바 부인",
+      "대이란 작전 검토",
+      "트럼프 이란"
+    ],
+    "thumb_copy": "밴스·이스라엘 3시간 이란 밀담! / 네타냐후 \"쿠바 위협은 모른다\" 선 그어",
+    "source_url": "https://www.globekoreanews.com/news/live/iran-us/",
+    "detected_at": "2026-12-30T23:27:22+09:00"
+  },
+  {
+    "id": "2026-12-30-59",
+    "region": "overseas",
+    "category": "AI·모빌리티",
+    "title": "테슬라, 핸들 없는 '사이버캡' 첫 판매(2만9,990달러)…재판매 금지·언제든 바이백 조건",
+    "audio_point": "Electrek 보도 계약서 분석 — 운전대 없는 로보택시 첫 인도, 테슬라 승인 없이 재판매 금지·회사 언제든 되사갈 수 있는 파격 조항 포함",
+    "kr_keywords": [
+      "테슬라 사이버캡 가격",
+      "핸들 없는 전기차",
+      "사이버캡 재판매 금지",
+      "로보택시 계약"
+    ],
+    "thumb_copy": "핸들 없는 테슬라 4천만 원대 첫 판매! / 단, 승인 없이 '되팔기 금지' 조건",
+    "source_url": "https://www.gurufocus.com/news/9275529/first-look-google-gemini-code-theft-fed-minutes-tesla-cybercab",
+    "detected_at": "2026-12-30T23:27:22+09:00"
+  },
+  {
+    "id": "2026-12-30-60",
+    "region": "domestic",
+    "category": "정치·국회",
+    "title": "[현장 발언] 국힘, 시국선언 대학생 국회 초청…\"강원교육청 청소년 집회 파악은 학생 사찰\"",
+    "audio_point": "국회 토론회·수석대변인 브리핑 원음 — 장동혁 \"거대한 세대교체 물결\" + 박충권 \"누가 지시했는지 낱낱이 밝혀라\" 공세",
+    "kr_keywords": [
+      "대학생 시국선언 국회",
+      "청소년 집회 학생 사찰",
+      "장동혁 세대교체",
+      "강원교육청 의혹"
+    ],
+    "thumb_copy": "국힘, 시국선언 대학생 국회 초청 / \"청소년 집회 파악 = 학생 사찰\" 공세",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612302218013486",
+    "detected_at": "2026-12-30T23:27:22+09:00"
+  },
+  {
+    "id": "2026-12-30-61",
+    "region": "domestic",
+    "category": "법조·탄핵",
+    "title": "조희대 측 이종석 전 헌재소장 \"탄핵소추권 남용 각하해야…권한 정지로 자료 확보 제한\"",
+    "audio_point": "서초구 법무법인 출근길 원음 — \"재판 불만이 주목적\" 주장, 헌재의 '전원합의체 기일 신속 지정' 설명 요구엔 권한 정지 제약 언급",
+    "kr_keywords": [
+      "조희대 대리인 이종석",
+      "탄핵소추권 남용 각하",
+      "전원합의체 내규",
+      "헌재 변론준비"
+    ],
+    "thumb_copy": "조희대 측 \"탄핵은 소추권 남용!\" / \"권한 정지로 자료 확보도 막혔다\"",
+    "source_url": "https://www.newgbnews.com/news/view.php?idx=415227",
+    "detected_at": "2026-12-30T23:27:22+09:00"
   }
 ]
