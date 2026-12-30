@@ -732,5 +732,85 @@
     "thumb_copy": "네이버·두나무 \"깊은 유감\" 공동 반발! / 글로벌 도전 막혔다, 불복 소송 가나",
     "source_url": "https://www.dailian.co.kr/news/view/1733887/%EB%84%A4%EC%9D%B4%EB%B2%84%EB%91%90%EB%82%98%EB%AC%B4-%E2%80%9C%EA%B2%B0%ED%95%A9-%EB%B6%88%ED%97%88-%EC%9C%A0%EA%B0%90%E2%80%9D%ED%9B%84%EC%86%8D-2026",
     "detected_at": "2026-12-30T17:27:22+09:00"
+  },
+  {
+    "id": "2026-12-30-47",
+    "region": "overseas",
+    "category": "지정학·중동",
+    "title": "[후속 속보] 이란 최고지도자 고문 \"호르무즈 절대 안 연다\"…사우디 연합군, 후티 미사일 2발 요격",
+    "audio_point": "테헤란 관제 집회 원음 — 모함마드 모흐베르 \"호르무즈 통제 유지·봉쇄 격파가 국정 원칙\" 선언 + 사우디 연합군 성명 \"위협 원점 군사 대응 예고\"",
+    "kr_keywords": [
+      "호르무즈 해협 봉쇄",
+      "이란 최고지도자 고문",
+      "사우디 후티 미사일 요격",
+      "중동 확전"
+    ],
+    "thumb_copy": "이란 \"호르무즈 절대 안 연다\" / 사우디, 후티 미사일 2발 요격·보복 예고",
+    "source_url": "https://www.iranintl.com/en/liveblog/202612267802",
+    "detected_at": "2026-12-30T19:27:22+09:00"
+  },
+  {
+    "id": "2026-12-30-48",
+    "region": "overseas",
+    "category": "금융·증시",
+    "title": "연준 의사록 대기 속 닛케이 +0.5%(연간 +20%)·상하이 +0.6% 상승…美 FAA 쿠바 영공 재개방",
+    "audio_point": "AFP 시장 브리핑 — 12월 금리 인상 만장일치 의사록 공개 앞두고 2027년 2~3회 추가 인상 시그널 주목, 파나마 코파항공 쿠바 주간 운항 재개",
+    "kr_keywords": [
+      "연준 의사록 점도표",
+      "닛케이 마감",
+      "2027 미국 금리 전망",
+      "쿠바 영공 재개방"
+    ],
+    "thumb_copy": "만장일치 금리 인상 의사록 공개 임박 / 2027년 '2회 vs 3회' 인상 갈림길",
+    "source_url": "https://www.afp.com/en/most-stocks-rise-traders-weigh-ai-outlook-cuba-and-fed",
+    "detected_at": "2026-12-30T19:27:22+09:00"
+  },
+  {
+    "id": "2026-12-30-49",
+    "region": "overseas",
+    "category": "AI·반도체",
+    "title": "[스펙 비교] 구글 TPU 2027 생산량 엔비디아 근접…성능은 루빈이 TPU 8t의 3배",
+    "audio_point": "TechTimes 분석 — 수량만 보면 비슷해지지만 제조사 피크 기준 엔비디아 루빈(35 PFLOPS)이 구글 TPU 8t(12.6 PFLOPS)의 약 3배, 구글 클라우드 매출 +103%",
+    "kr_keywords": [
+      "엔비디아 루빈 성능",
+      "구글 TPU 8t",
+      "AI 칩 수량 비교",
+      "구글 클라우드 매출"
+    ],
+    "thumb_copy": "구글 칩 수량 엔비디아 추격! / 진짜 성능은 루빈이 TPU 3배?",
+    "source_url": "https://www.techtimes.com/articles/333174/20261230/google-expects-2027-tpu-output-match-nvidia-rubin-chip-lists-nearly-triple-training-peak.htm",
+    "detected_at": "2026-12-30T19:27:22+09:00"
+  },
+  {
+    "id": "2026-12-30-50",
+    "region": "domestic",
+    "category": "언론·법조",
+    "title": "[속보] 방미통위, 유진이엔티 'YTN 최대주주' 자격 직권취소…2년 10개월 만에 민영화 번복",
+    "audio_point": "과천청사 제62차 회의 브리핑 원음 — 위원 2명 퇴장 속 3명 찬성 가결(장래효), 유진그룹 취소소송·집행정지 예고 vs 언론노조 \"환영\"",
+    "kr_keywords": [
+      "YTN 최대주주 취소",
+      "방미통위 유진이엔티",
+      "YTN 민영화 번복",
+      "유진그룹 법적대응"
+    ],
+    "thumb_copy": "방미통위, YTN 최대주주 직권취소! / 2년 10개월 만에 뒤집힌 민영화",
+    "source_url": "https://www.yna.co.kr/view/AKR20261230138653017",
+    "detected_at": "2026-12-30T19:27:22+09:00"
+  },
+  {
+    "id": "2026-12-30-51",
+    "region": "domestic",
+    "category": "정치·국회",
+    "title": "[후속] 이틀째 필리버스터 대치…1주택자 재산세 특례·1.5조 지방세원 연내 처리 빨간불",
+    "audio_point": "국회 최고위·기자간담회 원음 — 한병도 \"국민 삶 정치 흥정 대상 아냐\" vs 정점식 \"여당이 일정 미루고 야당 탓\", 진보 4당 협조 거부로 강제 종결 난항",
+    "kr_keywords": [
+      "1주택자 재산세 특례",
+      "필리버스터 일몰법",
+      "지방세원 1조5000억",
+      "범여권 4당 균열"
+    ],
+    "thumb_copy": "1주택자 재산세 감면도 멈췄다! / 필리버스터 대치에 일몰법 5건 비상",
+    "source_url": "https://www.etoday.co.kr/news/view/2667069",
+    "detected_at": "2026-12-30T19:27:22+09:00"
   }
 ]
