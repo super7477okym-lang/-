@@ -816,5 +816,90 @@
     "thumb_copy": "\"외면하면 여의도 다시 간다\" / 대학생, 1월 8일 2차 총궐기 예고",
     "source_url": "https://www.mbn.co.kr/news/politics/5239317",
     "detected_at": "2026-12-31T19:27:22+09:00"
+  },
+  {
+    "id": "2026-12-31-51",
+    "region": "overseas",
+    "category": "국제·안보",
+    "title": "이란 외무장관 아라그치 \"어느 때보다 전쟁 준비 철저\"…테헤란 화학무기 전문가 피살 배후로 이스라엘 첫 지목",
+    "audio_point": "아바스 아라그치 이란 외무장관 31일 발언 — '그 어느 때보다 전쟁 준비가 돼 있다' 경고 및 약 2주 전 테헤란 인근 피살 전문가 배후로 이스라엘 첫 공식 지목",
+    "kr_keywords": [
+      "이란 외무장관",
+      "아라그치 경고",
+      "전쟁 준비",
+      "이스라엘 암살",
+      "중동 긴장"
+    ],
+    "thumb_copy": "\"어느 때보다 전쟁 준비 완료\" / 이란, 이스라엘 배후 첫 지목",
+    "source_url": "https://www.timesofisrael.com/live-daily-briefing-dec-31-from-cuba-to-iran-is-israeli-intel-driving-trumps-policy/",
+    "detected_at": "2026-12-31T21:27:22+09:00"
+  },
+  {
+    "id": "2026-12-31-52",
+    "region": "overseas",
+    "category": "투자·AI",
+    "title": "'빅쇼트' 마이클 버리 \"AI 버블 이미 터졌다…설비투자 1년 내 정점\" vs 개빈 베이커 \"엔비디아 저평가\"",
+    "audio_point": "야후 파이낸스 31일 보도 — 사이온 창업자 마이클 버리 'AI 설비투자 1년 내 피크·젠슨 황 복귀는 약점 신호' 주장 vs 개빈 베이커 반박 정면 충돌",
+    "kr_keywords": [
+      "마이클 버리",
+      "AI 버블",
+      "엔비디아 저평가",
+      "젠슨 황 복귀",
+      "빅쇼트"
+    ],
+    "thumb_copy": "빅쇼트 버리 \"AI 버블 터졌다!\" / 월가 정점론·저평가론 정면 충돌",
+    "source_url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-says-ai-bubble-115650194.html",
+    "detected_at": "2026-12-31T21:27:22+09:00"
+  },
+  {
+    "id": "2026-12-31-53",
+    "region": "overseas",
+    "category": "국제·외교",
+    "title": "교황 레오 14세 \"미·쿠바 즉각 대화·주권 존중\" 촉구…미, 유엔 안보리서 외교적 고립",
+    "audio_point": "원뉴스페이지 31일 브리핑 — 로마 교황 레오 14세 바티칸 연설에서 쿠바 주권 존중·긴급 대화 호소 및 안보리 긴급회의서 미 대사 마이크 왈츠 '쿠바는 후티 같다' 반박",
+    "kr_keywords": [
+      "교황 레오 14세",
+      "미 쿠바 대화",
+      "유엔 안보리",
+      "쿠바 주권",
+      "국제 외교"
+    ],
+    "thumb_copy": "교황 \"미·쿠바 당장 대화하라\" / 안보리 긴급회의서 미국 고립",
+    "source_url": "https://www.onenewspage.com/global-briefing/archive/2026/12/31/morning/",
+    "detected_at": "2026-12-31T21:27:22+09:00"
+  },
+  {
+    "id": "2026-12-31-54",
+    "region": "domestic",
+    "category": "정치·경제",
+    "title": "[후속 속보] 52시간 필리버스터 종료…지방세법 등 일몰법 5건 본회의 최종 통과(연 1조5,000억 공백 방어)",
+    "audio_point": "31일 저녁 8시 필버 중단 직후 본회의 표결 — 지방세기본법(154인)·지방세법(155인) 만장일치 가결, 한병도 '제야의 종소리 듣게 됐다' vs 정점식 '하루 45억 책임은 여당'",
+    "kr_keywords": [
+      "일몰법 5건 통과",
+      "필리버스터 종료",
+      "담뱃세 1조5000억",
+      "지방세법 통과",
+      "세종시특별법"
+    ],
+    "thumb_copy": "52시간 필버 끝! 5건 최종 통과 / 남은 3건은 내년 1월 처리로",
+    "source_url": "https://newspim.com/news/view/20261231001043",
+    "detected_at": "2026-12-31T21:27:22+09:00"
+  },
+  {
+    "id": "2026-12-31-55",
+    "region": "domestic",
+    "category": "사회·날씨",
+    "title": "밤 9시 전국 한파특보…새해 첫날 서울 체감 '-23도'·서해안 최대 25cm 폭설",
+    "audio_point": "SBS 31일 밤 기상 보도 — 1월 1일 서울 아침 -14도·체감 -23도 올겨울 최강 한파, 전북 서해안 25cm·충남 서해안 15cm 폭설 및 보신각 등 도심 행사 한파 비상",
+    "kr_keywords": [
+      "새해 첫날 한파",
+      "서울 체감 영하23도",
+      "서해안 폭설",
+      "한파주의보",
+      "새해 해돋이"
+    ],
+    "thumb_copy": "새해 첫날 체감 -23도 곤두박질! / 서해안 25cm 폭설 비상",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918703",
+    "detected_at": "2026-12-31T21:27:22+09:00"
   }
 ]
