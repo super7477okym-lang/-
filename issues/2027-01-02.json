@@ -168,5 +168,90 @@
     "thumb_copy": "금융·의료까지 '기본사회'?\n신년사 '양극화' 0→9회",
     "source_url": "https://news.nate.com/view/20270102n00379",
     "detected_at": "2027-01-02T03:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-11",
+    "region": "overseas",
+    "category": "유럽·에너지",
+    "title": "EU, 러시아산 LNG 수입 새해 전면 금지 발효…영국도 해상보험·운송 서비스 차단",
+    "audio_point": "Urgewald 알렉산더 커크 활동가 발언 인용 — EU가 2026년 야말 LNG의 80%(110억 유로↑)를 수입했으나 금수 조치 직전 노르웨이 연안에 쇄빙선 6척이 정박해 수출 차질 가시화",
+    "kr_keywords": [
+      "EU 러시아 LNG 금지",
+      "영국 해상보험 차단",
+      "야말 LNG 수출 중단",
+      "유럽 천연가스",
+      "러시아 제재"
+    ],
+    "thumb_copy": "EU, 러 LNG 새해 전면 차단\n110억 유로 가스길 막혔다",
+    "source_url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-zelensky-putin-trump-news-b3101606.html",
+    "detected_at": "2027-01-02T05:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-12",
+    "region": "overseas",
+    "category": "미국·백악관",
+    "title": "[AP 속보] 트럼프, 마이크 왈츠 백악관 대변인 임명…쿠바·이란 확전 국면 대언론 정면돌파",
+    "audio_point": "유엔 안보리에서 쿠바 측과 공개 설전을 벌였던 마이크 왈츠를 백악관 대변인으로 전격 발탁, 쿠바·이란 안보 메시지 강공 기조 재확인",
+    "kr_keywords": [
+      "트럼프 백악관 대변인",
+      "마이크 왈츠 임명",
+      "미국 쿠바 이란",
+      "유엔 안보리 설전",
+      "백악관 인사"
+    ],
+    "thumb_copy": "유엔서 붙었던 강경파\n트럼프 새 대변인 전격 발탁",
+    "source_url": "https://apnews.com/article/trump-waltz-cuba-iran-white-house-bb419277ce0d0f672a066bcf955e087f",
+    "detected_at": "2027-01-02T05:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-13",
+    "region": "overseas",
+    "category": "AI·투자",
+    "title": "JP모건 젬발리스트 \"2027년 AI 주식, 죽었다 살아난다\"…강세론 vs 과잉 연산 논쟁",
+    "audio_point": "마이클 젬발리스트 JP모건 자산운용 전략 회장이 2027년 전망 보고서에서 2026년 AI 바스켓(+5%) 부진을 딛고 \"AI 트레이드 부활(back from the dead)\"을 선언",
+    "kr_keywords": [
+      "JP모건 AI 전망",
+      "2027 AI 주식 부활",
+      "마이클 젬발리스트",
+      "엔비디아 반등",
+      "미국 기술주"
+    ],
+    "thumb_copy": "JP모건 \"AI 주식 부활한다\"\n2027년 기술주 반등 예고",
+    "source_url": "https://www.businessinsider.com/jpmorgan-investors-top-ai-trends-to-watch-compute-nvidia-2027-1",
+    "detected_at": "2027-01-02T05:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-14",
+    "region": "domestic",
+    "category": "정치·사회",
+    "title": "[조선일보] 김어준, 2차 총궐기 예고 대학생들에 \"이야~ 무서운데?\" 비아냥 발언 논란",
+    "audio_point": "유튜버 김어준이 1일 조희대 대법원장 탄핵소추 철회 2차 총궐기를 예고한 대학생들을 향해 \"이야~ 무서운데?\", \"언론이 추켜세우니 정말 잘하는 줄 안다\"고 한 발언 논란",
+    "kr_keywords": [
+      "김어준 대학생 발언",
+      "2차 총궐기",
+      "조희대 탄핵 반대",
+      "대학생 시국선언",
+      "정치 논란"
+    ],
+    "thumb_copy": "대학생 총궐기 예고에\n\"이야~ 무서운데?\" 발언 논란",
+    "source_url": "https://news.chosun.com/svc/csletter/csletter.html",
+    "detected_at": "2027-01-02T05:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-15",
+    "region": "domestic",
+    "category": "생활·기상",
+    "title": "오늘(2일)도 서울 영하 12도(체감 -16도) 맹추위…호남 서부·충남 서해안 15cm 이상 눈",
+    "audio_point": "YTN 오전 4시 6분 기상 속보 — 새해 이틀째 낮에도 전국 대부분 영하권, 새벽 시간당 1~3cm 강한 눈 집중 및 제주 산간 5~10cm 추가 적설 예보",
+    "kr_keywords": [
+      "오늘 날씨 영하 12도",
+      "서해안 폭설 15cm",
+      "체감온도 영하 16도",
+      "한파 대설특보",
+      "주말 날씨"
+    ],
+    "thumb_copy": "서울 아침 -12°C·체감 -16°C\n서해안 15cm↑ 폭설 주의",
+    "source_url": "https://www.ytn.co.kr/_ln/0108_202701020406274728",
+    "detected_at": "2027-01-02T05:27:22+09:00"
   }
 ]
