@@ -678,5 +678,90 @@
     "thumb_copy": "오늘 밤 11시 트럼프 회견\n미 민주당 \"3일 탄핵안 발의\"",
     "source_url": "https://www.yna.co.kr/view/MYH20270102009000038",
     "detected_at": "2027-01-02T15:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-41",
+    "region": "overseas",
+    "category": "중동·긴급속보",
+    "title": "[후속 속보] 이란 미사일 반격 확산…예루살렘 2명 부상·리야드 미 대사관 피격·안보리 긴급회의 요청",
+    "audio_point": "WION 라이브 업데이트상 이란 보복 공습 여파로 예루살렘 부상자 2명·리야드 미 대사관 피격이 보고됐고, 페제시키안 이란 대통령은 \"파괴적 대응\"을 선언하며 유엔 안보리 긴급회의를 요청",
+    "kr_keywords": [
+      "리야드 미 대사관 피격",
+      "예루살렘 공습",
+      "페제시키안 성명",
+      "유엔 안보리 긴급회의",
+      "이란 보복 미사일"
+    ],
+    "thumb_copy": "리야드 미 대사관 피격\n예루살렘까지 미사일 반격",
+    "source_url": "https://www.wionews.com/world/live-blog-us-israel-iran-war-live-updates-donald-trump-mojtaba-khamenei-eisenkot-op-true-alliance-tehran-mother-of-all-bombs-b1-1798852168933",
+    "detected_at": "2027-01-02T17:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-42",
+    "region": "overseas",
+    "category": "원자재·관세",
+    "title": "트럼프 '구리 15% 관세' 발표에 미국 구리 선물 장중 +19% 사상 최대 폭등(종가 +10%)",
+    "audio_point": "COMEX 미국 구리 선물이 장중 약 19% 치솟아 역대 최대 일중 상승폭을 기록(+10% 마감)하며 런던 LME(+4%) 대비 약 6.5% 가격 프리미엄 형성",
+    "kr_keywords": [
+      "구리 15% 관세",
+      "구리 선물 폭등",
+      "COMEX LME 프리미엄",
+      "원자재 인플레이션",
+      "핵심광물 관세"
+    ],
+    "thumb_copy": "구리 선물 장중 19% 폭등\n관세 15%에 사상 최대 기록",
+    "source_url": "https://nextinvestors.com/articles/happy-new-year-copper-pops-cuba-gets-bombed-and-chinas-next-move-looms/",
+    "detected_at": "2027-01-02T17:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-43",
+    "region": "overseas",
+    "category": "미국·안보분석",
+    "title": "[로이터 분석] 쿠바·이란 연쇄 공습에 \"미 정밀 미사일 비축고 바닥 우려\"…리처드 하스 직격",
+    "audio_point": "리처드 하스 전 미 외교협회(CFR) 회장이 X에 \"이란 재공습이 무엇을 이룰지 불분명…유가 폭등만 부를 것\"이라고 비판한 가운데, 미 육군 정밀 장거리 미사일 소진 우려가 재조명",
+    "kr_keywords": [
+      "미국 미사일 재고",
+      "리처드 하스 비판",
+      "트럼프 전쟁 권한",
+      "중동 확전 리스크",
+      "로이터 분석"
+    ],
+    "thumb_copy": "\"미국 미사일 바닥난다\"\n전 외교협회장 작심 직격",
+    "source_url": "https://www.investing.com/news/politics-news/analysiswith-strikes-on-cuba-and-iran-trump-looks-past-risks-to-his-legacy-5109737",
+    "detected_at": "2027-01-02T17:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-44",
+    "region": "domestic",
+    "category": "경제·물가",
+    "title": "[후속 속보] 정부 \"휘발윳값 급등 땐 최고가격제 재도입 검토\"…4일부터 주유소 범부처 합동점검",
+    "audio_point": "박동일 산업통상부 차관이 자원 수급상황 점검회의 직후 \"1월 원유·나프타 100% 확보로 당장 수급 영향은 제한적\"이라면서도 폭등 시 휘발유 최고가격제 재도입과 4일 현장점검을 공식화",
+    "kr_keywords": [
+      "휘발유 최고가격제 재도입",
+      "주유소 합동점검",
+      "원유 나프타 수급",
+      "박동일 산업부 차관",
+      "비축유 스와프"
+    ],
+    "thumb_copy": "\"기름값 급등 땐 다시 묶는다\"\n4일부터 주유소 합동점검",
+    "source_url": "https://www.mt.co.kr/economy/2027/01/02/2027010215465337536",
+    "detected_at": "2027-01-02T17:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-45",
+    "region": "domestic",
+    "category": "외교·중동",
+    "title": "[연합뉴스] \"공급 막히는 건 전례 없다\"…카타르 에너지장관 경고·영국 공관 철수 및 긴급 중재",
+    "audio_point": "사드 셰리다 알 카비 카타르 에너지부 장관의 \"에너지 생산국 공격과 공급 봉쇄는 전례 없는 충격\" 원음 발언과 영국 버넘 총리의 트럼프 통화·주테헤란 공관 철수 소식",
+    "kr_keywords": [
+      "카타르 에너지장관 경고",
+      "원유 공급 봉쇄",
+      "영국 대사관 철수",
+      "버넘 총리 중재",
+      "호르무즈 에너지 위기"
+    ],
+    "thumb_copy": "\"공급 봉쇄는 전례 없다\"\n카타르 경고·영국 공관 철수",
+    "source_url": "https://www.yna.co.kr/view/MYH20270102010000038",
+    "detected_at": "2027-01-02T17:27:22+09:00"
   }
 ]
