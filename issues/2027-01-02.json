@@ -933,5 +933,90 @@
     "thumb_copy": "중동 교민 \"악몽 재현됐다\"\n설악산 한파에 헬기 긴급 구조",
     "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919590",
     "detected_at": "2027-01-02T21:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-56",
+    "region": "overseas",
+    "category": "중동·긴급속보",
+    "title": "[AFP 속보] 바히디 이란 혁명수비대 총사령관 육성 \"정유시설 공격은 실수…강력 보복할 수밖에\"",
+    "audio_point": "아흐마드 바히디 이란 IRGC 총사령관이 국영TV 전화 인터뷰에서 \"적이 석유화학·정유시설을 공격하는 실수를 저질렀다…우리는 강력히 보복하겠다\"고 직접 육성 발언(하메네이 생사는 언급 안 함)",
+    "kr_keywords": [
+      "아흐마드 바히디",
+      "혁명수비대 보복 선언",
+      "이란 정유시설 피격",
+      "모즈타바 하메네이 생사",
+      "중동 전면전"
+    ],
+    "thumb_copy": "바히디 \"정유시설 때린 건 실수\"\n생존 확인 속 강력 보복 예고",
+    "source_url": "https://www.afp.com/en/latest-developments-us-and-israel-strike-iran",
+    "detected_at": "2027-01-02T23:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-57",
+    "region": "overseas",
+    "category": "중동·정치",
+    "title": "[AP 속보] 걸프 아랍국서 드론 파편으로 최소 16명 사망…트럼프, 국방·CIA·합참 대동 마러라고 회견",
+    "audio_point": "AP 집계상 걸프 아랍국 전역에서 이란 드론 파편으로 최소 16명이 숨졌고, 트럼프 대통령이 헤그세스 국방장관·래트클리프 CIA 국장·케인 합참의장과 함께 마러라고 회견을 개최",
+    "kr_keywords": [
+      "걸프국 16명 사망",
+      "트럼프 마러라고 회견",
+      "피트 헤그세스",
+      "이란 보복 피해",
+      "하가리 대변인"
+    ],
+    "thumb_copy": "걸프 아랍국 최소 16명 사망\n트럼프·군 수뇌부 긴급 회견",
+    "source_url": "https://ktla.com/news/nationworld/ap-us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew/",
+    "detected_at": "2027-01-02T23:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-58",
+    "region": "overseas",
+    "category": "안보·아메리카",
+    "title": "[WSJ] 미군, 쿠바 2차 공습용 공격장비 배치…국방부 \"정권 붕괴 대비 계획\" 지시",
+    "audio_point": "WSJ를 인용한 연합조보 보도에 따르면 미군이 트럼프 대통령 명령 시 즉시 투입할 쿠바 2차 공습용 공격장비를 배치했고, 국방부가 관타나모 보복 및 쿠바 정권 붕괴 시나리오 대비를 지시",
+    "kr_keywords": [
+      "쿠바 2차 공습",
+      "미국 남부사령부",
+      "관타나모 기지",
+      "트럼프 양면전쟁",
+      "중남미 위기"
+    ],
+    "thumb_copy": "이란 때린 뒤 쿠바도 준비\n미군 2차 공습 장비 배치 완료",
+    "source_url": "https://www.zaobao.com.sg/en/news/world/us-military-deploys-offensive-equipment-preparation-second-round-strikes-cuba",
+    "detected_at": "2027-01-02T23:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-59",
+    "region": "domestic",
+    "category": "증시·에너지",
+    "title": "[뉴스핌] 카타르에너지 라스라판·메사이드 LNG 항만 운영 중단…증권가 \"4일 코스피 급락은 제한적\"",
+    "audio_point": "카타르에너지가 라스라판·메사이드 항만 운영을 중단하고 모든 원유·가스선에 즉시 철수를 지시. 증권가는 4일 개장 초반 변동성을 경계하면서도 \"작년 3월(-15.9%) 같은 급락 재연 가능성은 낮다\"고 분석",
+    "kr_keywords": [
+      "카타르 LNG 중단",
+      "라스라판항 폐쇄",
+      "4일 코스피 전망",
+      "브렌트유 110달러",
+      "천연가스 가격"
+    ],
+    "thumb_copy": "카타르 LNG 항만 전면 중단\n4일 코스피 개장, 급락일까?",
+    "source_url": "https://www.newspim.com/news/view/20270102000200",
+    "detected_at": "2027-01-02T23:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-60",
+    "region": "domestic",
+    "category": "사회·정치",
+    "title": "[아주경제] 전국 대학 학생총회 '조희대 탄핵 규탄' 찬성 10만 명 돌파(85건 가결·96.5%)…8일 2차 집회 예고",
+    "audio_point": "'시국 투데이' 집계상 2일 오후 기준 전국 대학 학생총회 85건에서 조희대 대법원장 탄핵 규탄 결의안이 가결(투표 11만 2,305명 중 96.5% 찬성)됐고, 총학생회 연대체가 8일 2차 대규모 집회를 예고",
+    "kr_keywords": [
+      "대학생 탄핵 규탄",
+      "조희대 탄핵 반대",
+      "10만 명 돌파",
+      "1월 8일 총궐기",
+      "시국 투데이"
+    ],
+    "thumb_copy": "대학가 탄핵 규탄 10만 돌파\n96.5% 찬성·8일 다시 거리로",
+    "source_url": "https://www.ajunews.com/view/20270102215743730",
+    "detected_at": "2027-01-02T23:27:22+09:00"
   }
 ]
