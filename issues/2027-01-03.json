@@ -83,5 +83,90 @@
     "thumb_copy": "트럼프는 생사 언급 쏙 뺐다\n백악관 \"확인에 시간 걸려\"",
     "source_url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01118486648594112",
     "detected_at": "2027-01-03T01:27:22+09:00"
+  },
+  {
+    "id": "2027-01-03-06",
+    "region": "overseas",
+    "category": "중동·긴급속보",
+    "title": "[ABC News] 트럼프·이스라엘 총리 \"모즈타바 하메네이 제거\" 공식 발표…\"전쟁의 가장 큰 순간\"",
+    "audio_point": "트럼프 대통령이 트루스소셜에 \"모즈타바 하메네이와 최고위 장성 다수가 사망했다\"고 발표하고, 아이젠코트 이스라엘 총리실도 통화 후 첫 공습 제거 사실을 공식 발표(이란 외무장관은 부인 유지)",
+    "kr_keywords": [
+      "모즈타바 하메네이 사망",
+      "트럼프 트루스소셜",
+      "아이젠코트 총리",
+      "진정한 동맹 작전",
+      "이란 최고지도자"
+    ],
+    "thumb_copy": "트럼프 \"하메네이 사망\" 전격 발표\n이스라엘도 \"첫 공습서 제거\"",
+    "source_url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+    "detected_at": "2027-01-03T03:27:22+09:00"
+  },
+  {
+    "id": "2027-01-03-07",
+    "region": "overseas",
+    "category": "국제·안보",
+    "title": "[NDTV/유엔] 이란, 유엔 안보리 긴급회의 요구…유엔 인권최고대표 \"충격적 규모 민간인 피해 경고\"",
+    "audio_point": "이란 유엔대표부가 X로 안보리 긴급회의 소집을 공식 요구. 폴커 튀르크 유엔 인권최고대표는 성명에서 \"중동 전역 전쟁의 불길이 다시 붙어 충격적 피해가 닥칠 수 있다\"고 경고",
+    "kr_keywords": [
+      "유엔 안보리 긴급회의",
+      "폴커 튀르크 경고",
+      "이란 사망자 급증",
+      "중동 확전",
+      "민간인 피해"
+    ],
+    "thumb_copy": "이란 \"안보리 긴급회의 열어라\"\n유엔 \"충격적 인명피해\" 경고",
+    "source_url": "https://www.ndtv.com/world-news/us-israel-iran-war-live-updates-trump-confirms-fresh-strikes-on-iran-explosions-reported-across-iran-mojtaba-khamenei-12540168",
+    "detected_at": "2027-01-03T03:27:22+09:00"
+  },
+  {
+    "id": "2027-01-03-08",
+    "region": "overseas",
+    "category": "미국·정치",
+    "title": "[NYPost] 미 하원 민주당, 새 의회 개원 직후 '쿠바·이란 종전·관세 철회' 법안 공세…5일 첫 표결",
+    "audio_point": "3일 민주당 주도 120대 의회 출범 직후 전쟁 권한 제한·이란 종전·트럼프 관세 철회 법안이 추진되며, 5일에는 쿠바 군사행동을 의회 승인 없이 60일로 제한하는 결의안 본회의 표결 예고",
+    "kr_keywords": [
+      "미 민주당 의회 장악",
+      "트럼프 전쟁 권한 제한",
+      "쿠바 결의안 표결",
+      "관세 철회 법안",
+      "120대 미 의회"
+    ],
+    "thumb_copy": "민주당 의회 열자마자 총공세\n\"쿠바·이란 전쟁 멈춰라\" 표결",
+    "source_url": "https://nypost.com/2027/01/02/us-news/house-democrats-take-aim-at-trump-with-immediate-bill-blitz-on-tariffs-cuba-and-iran-in-new-congress/",
+    "detected_at": "2027-01-03T03:27:22+09:00"
+  },
+  {
+    "id": "2027-01-03-09",
+    "region": "domestic",
+    "category": "국제·속보",
+    "title": "[연합뉴스] 나탄즈·포르도 동시 피격…혁명수비대 \"호르무즈 선박 8척 공격\"·이란 인터넷 8%대 급감",
+    "audio_point": "이란이 나탄즈·포르도 양대 우라늄 농축시설 피격을 IAEA에 공식 통보(외부 방사능 증가 미보고). 혁명수비대는 호르무즈 인근 선박 8척 공격을 주장하며 수년간 경제 마비를 경고",
+    "kr_keywords": [
+      "나탄즈 포르도 피격",
+      "호르무즈 선박 공격",
+      "사우디 라스타누라",
+      "이란 인터넷 차단",
+      "IAEA 방사능"
+    ],
+    "thumb_copy": "양대 핵시설 동시 타격됐다\n\"호르무즈 선박 8척 공격\" 충격",
+    "source_url": "https://www.yna.co.kr/view/AKR20270103001800079",
+    "detected_at": "2027-01-03T03:27:22+09:00"
+  },
+  {
+    "id": "2027-01-03-10",
+    "region": "domestic",
+    "category": "국제·정치",
+    "title": "[YTN] 트럼프 \"하메네이 사망\" 공식 확인 vs 이란군 \"거짓 허풍…휴전 없는 공세 계속\"",
+    "audio_point": "YTN 속보 기준 트럼프와 이스라엘 총리가 통화 후 모즈타바 하메네이 사망을 확인한 반면, 이란 군 사령부와 국영TV는 '거짓 허풍'이라며 휴전 없는 연속 공격 명령을 발표",
+    "kr_keywords": [
+      "하메네이 사망 속보",
+      "이란 거짓 허풍 반박",
+      "휴전 거부",
+      "트럼프 아이젠코트 통화",
+      "이란 전쟁 확전"
+    ],
+    "thumb_copy": "美·이스라엘 \"하메네이 끝났다\"\n이란군 \"거짓 허풍, 계속 쏜다\"",
+    "source_url": "https://www.ytn.co.kr/_ln/0104_202701030240554432_001",
+    "detected_at": "2027-01-03T03:27:22+09:00"
   }
 ]
