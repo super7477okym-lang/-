@@ -848,5 +848,90 @@
     "thumb_copy": "미국 전략비축유 바닥\n44년 만에 최저·여유 330만 배럴",
     "source_url": "https://www.dailian.co.kr/news/view/1734925/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%95%88-%EC%98%A4%EB%8A%98%EB%89%B4%EC%8A%A4-%EC%A2%85%ED%95%A9-%E7%BE%8E%EC%9D%B4%EC%8A%A4%EB%9D%BC%EC%97%98-%EC%83%88-2027",
     "detected_at": "2027-01-02T19:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-51",
+    "region": "overseas",
+    "category": "중동·긴급속보",
+    "title": "[ABC 속보] 이란 보건부 \"사망 최소 97명·부상 389명\"…도하 미 대사관 드론 피격·두바이 요격 파편 사망",
+    "audio_point": "이란 보건부가 공습 피해 집계를 \"사망 최소 97명·부상 389명\"으로 공식 발표했고, 카타르 내무부는 도하 주재 미 대사관이 드론 피격(물적 피해·인명피해 없음)됐다고 확인. 두바이에서도 요격 파편으로 인도 국적자 1명 사망",
+    "kr_keywords": [
+      "이란 사망 97명",
+      "도하 미 대사관 피격",
+      "두바이 요격 파편",
+      "걸프국 보복 확산",
+      "중동 인명피해"
+    ],
+    "thumb_copy": "이란 사망 97명 공식 발표\n도하 미 대사관까지 드론 피격",
+    "source_url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+    "detected_at": "2027-01-02T21:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-52",
+    "region": "overseas",
+    "category": "중동·정치",
+    "title": "[NBC 속보] 리야드 미 대사관 드론 2대 직격 화재…\"작전 최소 2~3일 지속\"·트럼프 밤 11시 연설",
+    "audio_point": "트럼프 대통령이 미 동부시간 오전 9시(한국 밤 11시) 회견을 예고한 가운데, NBC는 사우디 리야드 미 대사관이 드론 3대 중 2대에 직격당해 화재가 났고 미 당국자가 이번 공습을 \"최소 2~3일 지속\"으로 밝혔다고 보도",
+    "kr_keywords": [
+      "리야드 미 대사관 화재",
+      "트럼프 밤 11시 연설",
+      "이란 공습 2~3일",
+      "MOAB 투하 영상",
+      "미 중부사령부"
+    ],
+    "thumb_copy": "사우디 미 대사관 드론 화재\n트럼프 \"2~3일 간다\" 회견 예고",
+    "source_url": "https://www.nbcnews.com/world/iran/live-blog/live-updates-iran-retaliatory-strikes-attack-us-israel-middle-east-rcna617424",
+    "detected_at": "2027-01-02T21:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-53",
+    "region": "overseas",
+    "category": "무역·통상",
+    "title": "[AP 브리핑] 트럼프, 캐나다산 승용차·부품 관세 25%→35% 전격 인상…\"자동차·유제품 불공정\"",
+    "audio_point": "백악관 팩트시트에 따르면 트럼프 대통령이 캐나다의 미국 자동차·유제품·주류 불공정 대우를 이유로 캐나다산 승용차·부품 관세를 25%에서 35%로 인상 발표",
+    "kr_keywords": [
+      "캐나다 자동차 관세 35%",
+      "트럼프 무역전쟁",
+      "북미 공급망 충격",
+      "자동차 부품 관세",
+      "백악관 팩트시트"
+    ],
+    "thumb_copy": "캐나다 차 관세 35%로 인상\n트럼프, 동맹에도 관세 폭탄",
+    "source_url": "https://www.tuscolatoday.com/business/ap-business-summarybrief-at-6-55-a-m-est/article_d0bcadb9-8081-5b6d-a525-f8996e533dc8.html",
+    "detected_at": "2027-01-02T21:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-54",
+    "region": "domestic",
+    "category": "국제·분석",
+    "title": "[연합뉴스 특보] JD 밴스 부통령, 이란 공습 지지 없이 '미군 안전'만 기원…백악관 내 이견 조짐",
+    "audio_point": "지난달 이란과 직접 협상했던 JD 밴스 미 부통령이 공습 직후 SNS에 지지 표명 없이 미군 안전만 기원하며 트럼프 대통령과 온도 차를 보인 정황과 미 생화학무기 기밀문건 공개 배경을 연합뉴스 특보가 분석",
+    "kr_keywords": [
+      "JD 밴스 이란 공습",
+      "트럼프 밴스 온도차",
+      "생화학무기 기밀문건",
+      "미국 민주당 탄핵론",
+      "이란전 장기화"
+    ],
+    "thumb_copy": "밴스 부통령은 지지 침묵\n트럼프 공습에 백악관 균열?",
+    "source_url": "https://www.yna.co.kr/view/MYH20270102013900038",
+    "detected_at": "2027-01-02T21:27:22+09:00"
+  },
+  {
+    "id": "2027-01-02-55",
+    "region": "domestic",
+    "category": "사회·현장",
+    "title": "[SBS 8뉴스] 중동 교민 \"악몽 재현\"·설악산 한파 속 등산객 3명 동상 대형 헬기 구조",
+    "audio_point": "SBS 8뉴스가 한밤중 사이렌·폭음을 겪은 중동 교민의 \"악몽이 재현됐다\" 원음 증언과 설악산 한파·강풍 속 동상 등산객 3명 대형 헬기 구조 소식을 보도(내일 수도권 최고 7cm 눈 예보)",
+    "kr_keywords": [
+      "중동 교민 증언",
+      "설악산 헬기 구조",
+      "한파 동상 사고",
+      "수도권 폭설 예보",
+      "새해 첫 주말 날씨"
+    ],
+    "thumb_copy": "중동 교민 \"악몽 재현됐다\"\n설악산 한파에 헬기 긴급 구조",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919590",
+    "detected_at": "2027-01-02T21:27:22+09:00"
   }
 ]
